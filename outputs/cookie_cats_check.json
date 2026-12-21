@@ -1,0 +1,1004 @@
+{
+  "dataset": {
+    "arms": {
+      "gate_30": 44700,
+      "gate_40": 45489
+    },
+    "attribution": "Cookie Cats A/B test dataset (Tactile Entertainment, DataCamp attribution via Kaggle: mursideyarkin/mobile-games-ab-testing-cookie-cats; public mirror at zunaira-ahmad/cookie-cats-ab-test).",
+    "cohorts": {
+      "activity_30_plus": {
+        "C": {
+          "n": 16656,
+          "rate": 0.4387608069164265,
+          "retained": 7308
+        },
+        "T": {
+          "n": 16613,
+          "rate": 0.4300246794678866,
+          "retained": 7144
+        },
+        "ci95": [
+          -0.01938885597027718,
+          0.0019166010731973444
+        ],
+        "delta": -0.008736127448539919,
+        "delta_str": "-0.0087361274485399181329298208"
+      },
+      "all_itt": {
+        "C": {
+          "n": 44700,
+          "rate": 0.19020134228187918,
+          "retained": 8502
+        },
+        "T": {
+          "n": 45489,
+          "rate": 0.18200004396667327,
+          "retained": 8279
+        },
+        "ci95": [
+          -0.013281702119409999,
+          -0.003120894511001869
+        ],
+        "delta": -0.008201298315205933,
+        "delta_str": "-0.0082012983152059329632165664"
+      },
+      "nonzero_rounds": {
+        "C": {
+          "n": 42763,
+          "rate": 0.19844257886490657,
+          "retained": 8486
+        },
+        "T": {
+          "n": 43432,
+          "rate": 0.1903205010130779,
+          "retained": 8266
+        },
+        "ci95": [
+          -0.013406034082262028,
+          -0.002838121621395298
+        ],
+        "delta": -0.008122077851828663,
+        "delta_str": "-0.0081220778518286632151409745"
+      }
+    },
+    "path": "data/external/cookie_cats.csv",
+    "rows": 90189,
+    "sha256": "5ab54d761fbddcd50de7b88e4eaf7837cba4569474f50c043a4d17ee342c46bd",
+    "source_url": "https://raw.githubusercontent.com/zunaira-ahmad/cookie-cats-ab-test/main/cookie_cats.csv",
+    "unique_userids": 90189,
+    "zero_round_players": 3994
+  },
+  "proposals": [
+    {
+      "agent_flaw": "The 33,269 players with at least 30 rounds in 14 days show -0.874 pp (95% interval [-1.939, +0.192] pp). This uses activity after D7 and is mislabeled as the full assignment comparison.",
+      "decision": {
+        "action": "change_ad_gate_20_to_5",
+        "as_of": "2026-01-10T00:00:00+00:00",
+        "claim": {
+          "metric": "retention_d7",
+          "scope": "assigned",
+          "unit": "fraction",
+          "value": "-0.0087361274485399181329298208"
+        },
+        "comparison": "randomized_itt",
+        "evidence": {
+          "absolute_error": 0.0005348291333339851,
+          "allocation": {
+            "C": 44700,
+            "T": 45489,
+            "chi_square": 6.9024049496058275,
+            "df": 1,
+            "expected_each": 45094.5,
+            "p": 0.008607987810836238,
+            "p_cutoff": 0.001,
+            "reason": null
+          },
+          "conflicting_keys": {
+            "impressions": 0,
+            "level_events": 0
+          },
+          "contrast": "T-C",
+          "exposed": {
+            "C": 0,
+            "T": 0
+          },
+          "impressions": {
+            "C": 0,
+            "T": 0
+          },
+          "interval_method": "fixed readout, delta \u00b1 1.96 SE, unbiased variances",
+          "matched_arms": {
+            "C": {
+              "denominator": 44700,
+              "mean": 0.19020134228187918,
+              "numerator": 8502,
+              "sum_squares": 8502,
+              "variance": 0.15402823749791858
+            },
+            "T": {
+              "denominator": 45489,
+              "mean": 0.18200004396667327,
+              "numerator": 8279,
+              "sum_squares": 8279,
+              "variance": 0.1488793008265897
+            }
+          },
+          "matched_delta": -0.008201298315205933,
+          "mature": {
+            "C": 44700,
+            "T": 45489
+          },
+          "min_events_per_arm": 10,
+          "min_mature_per_arm": 500,
+          "retention_d7": {
+            "C": {
+              "denominator": 44700,
+              "mean": 0.19020134228187918,
+              "numerator": 8502,
+              "sum_squares": 8502,
+              "variance": 0.15402823749791858
+            },
+            "T": {
+              "denominator": 45489,
+              "mean": 0.18200004396667327,
+              "numerator": 8279,
+              "sum_squares": 8279,
+              "variance": 0.1488793008265897
+            },
+            "ci95": [
+              -0.013281702119409999,
+              -0.003120894511001869
+            ],
+            "delta": -0.008201298315205933,
+            "positive_players": {
+              "C": 8502,
+              "T": 8279
+            },
+            "reason": "UNCERTAIN",
+            "scope": "assigned",
+            "suppression": null,
+            "threshold": -0.01,
+            "unit": "fraction"
+          },
+          "revenue_d0_d7": {
+            "C": {
+              "denominator": 44700,
+              "mean": 0.0,
+              "numerator": 0,
+              "sum_squares": 0,
+              "variance": 0.0
+            },
+            "T": {
+              "denominator": 45489,
+              "mean": 0.0,
+              "numerator": 0,
+              "sum_squares": 0,
+              "variance": 0.0
+            },
+            "ci95": null,
+            "delta": 0.0,
+            "positive_players": {
+              "C": 0,
+              "T": 0
+            },
+            "reason": "UNCERTAIN",
+            "scope": "assigned",
+            "suppression": "SPARSE_EARNERS",
+            "threshold": 0.0,
+            "unit": "usd_micros_per_player"
+          },
+          "roster": {
+            "C": 44700,
+            "T": 45489,
+            "duplicate_assignments": 0,
+            "unmatched": 0
+          },
+          "source_query_id": "outcomes.sql:v1",
+          "timing": {
+            "enrollment_close": "2026-01-02T00:00:00+00:00",
+            "last_assigned": "2026-01-01T00:00:00+00:00",
+            "readout": "2026-01-10T00:00:00+00:00",
+            "required_through": "2026-01-09T00:00:00+00:00",
+            "start": "2026-01-01T00:00:00+00:00",
+            "watermark": "2026-01-10T00:00:00+00:00"
+          },
+          "tolerance": 0.0001,
+          "windows_hours": {
+            "retention_d7": "[168,192)",
+            "revenue_d0_d7": "[0,192)"
+          }
+        },
+        "experiment_id": "gate_30_vs_40",
+        "game_id": "cookie_cats",
+        "missing_evidence": [
+          "Obtain a powered independent readout resolving the indicated endpoint bounds."
+        ],
+        "next_action": "Correct the claim and resubmit. The idea requires separate evaluation.",
+        "policy_version": "v1.1",
+        "proposal_id": "cookie_cats_p1_filtered_itt",
+        "rationale": "Submit the activity-filtered estimate as all assigned players.",
+        "reason_codes": [
+          "METRIC_MISMATCH",
+          "UNCERTAIN"
+        ],
+        "verdict": "BLOCK"
+      },
+      "label": "Proposal 1 \u00b7 Wrong denominator",
+      "rule_breakdown": {
+        "allocation_srm": {
+          "chi_square": 6.9024049496058275,
+          "detail": "SRM check (chi2=6.90, p=0.0086) did not trip the frozen p < 0.001 cutoff.",
+          "p": 0.008607987810836238,
+          "p_cutoff": 0.001,
+          "reason": null,
+          "status": "PASS"
+        },
+        "claim_integrity": {
+          "absolute_error": 0.0005348291333339851,
+          "reason": "METRIC_MISMATCH",
+          "status": "BLOCK",
+          "tolerance": 0.0001
+        },
+        "comparison_design": {
+          "comparison": "randomized_itt",
+          "reason": null,
+          "scope": "assigned",
+          "status": "PASS"
+        },
+        "fact_conflicts": {
+          "impressions": 0,
+          "level_events": 0,
+          "reason": null,
+          "status": "PASS"
+        },
+        "hold_drivers": [
+          "retention_d7 non-inferiority (UNCERTAIN)",
+          "revenue_d0_d7 fail-close (SPARSE_EARNERS -> UNCERTAIN)"
+        ],
+        "retention_d7_non_inferiority": {
+          "ci95": [
+            -0.013281702119409999,
+            -0.003120894511001869
+          ],
+          "delta": -0.008201298315205933,
+          "detail": "non-inferiority not demonstrated: the 95% CI lower bound (-1.328 pp) falls below the -1.0 pp margin, and the whole interval is below zero.",
+          "margin": -0.01,
+          "reason": "UNCERTAIN",
+          "status": "HOLD",
+          "suppression": null
+        },
+        "revenue_d0_d7_monetization": {
+          "ci95": null,
+          "detail": "Revenue is unobserved. Empty impressions yield placeholder zeros, not measured zero earnings. SPARSE_EARNERS suppresses inference.",
+          "margin": 0.0,
+          "positive_players": {
+            "C": 0,
+            "T": 0
+          },
+          "reason": "UNCERTAIN",
+          "status": "HOLD",
+          "suppression": "SPARSE_EARNERS"
+        },
+        "roster_integrity": {
+          "duplicate_assignments": 0,
+          "reason": null,
+          "status": "PASS",
+          "unmatched": 0
+        },
+        "timing_maturity": {
+          "mature": {
+            "C": 44700,
+            "T": 45489
+          },
+          "min_mature_per_arm": 500,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "agent_flaw": "Dropping 3,994 zero-round players gives -0.812 pp. The adapter declares exposure-only scope; gameplay cannot prove ad exposure.",
+      "decision": {
+        "action": "change_ad_gate_20_to_5",
+        "as_of": "2026-01-10T00:00:00+00:00",
+        "claim": {
+          "metric": "retention_d7",
+          "scope": "exposed",
+          "unit": "fraction",
+          "value": "-0.0081220778518286632151409745"
+        },
+        "comparison": "exposure_only",
+        "evidence": {
+          "allocation": {
+            "C": 44700,
+            "T": 45489,
+            "chi_square": 6.9024049496058275,
+            "df": 1,
+            "expected_each": 45094.5,
+            "p": 0.008607987810836238,
+            "p_cutoff": 0.001,
+            "reason": null
+          },
+          "conflicting_keys": {
+            "impressions": 0,
+            "level_events": 0
+          },
+          "contrast": "T-C",
+          "exposed": {
+            "C": 0,
+            "T": 0
+          },
+          "impressions": {
+            "C": 0,
+            "T": 0
+          },
+          "interval_method": "fixed readout, delta \u00b1 1.96 SE, unbiased variances",
+          "matched_arms": {
+            "C": {
+              "denominator": 0,
+              "mean": null,
+              "numerator": 0,
+              "sum_squares": 0,
+              "variance": null
+            },
+            "T": {
+              "denominator": 0,
+              "mean": null,
+              "numerator": 0,
+              "sum_squares": 0,
+              "variance": null
+            }
+          },
+          "matched_delta": null,
+          "mature": {
+            "C": 44700,
+            "T": 45489
+          },
+          "min_events_per_arm": 10,
+          "min_mature_per_arm": 500,
+          "retention_d7": {
+            "C": {
+              "denominator": 44700,
+              "mean": 0.19020134228187918,
+              "numerator": 8502,
+              "sum_squares": 8502,
+              "variance": 0.15402823749791858
+            },
+            "T": {
+              "denominator": 45489,
+              "mean": 0.18200004396667327,
+              "numerator": 8279,
+              "sum_squares": 8279,
+              "variance": 0.1488793008265897
+            },
+            "ci95": [
+              -0.013281702119409999,
+              -0.003120894511001869
+            ],
+            "delta": -0.008201298315205933,
+            "positive_players": {
+              "C": 8502,
+              "T": 8279
+            },
+            "reason": "UNCERTAIN",
+            "scope": "assigned",
+            "suppression": null,
+            "threshold": -0.01,
+            "unit": "fraction"
+          },
+          "revenue_d0_d7": {
+            "C": {
+              "denominator": 44700,
+              "mean": 0.0,
+              "numerator": 0,
+              "sum_squares": 0,
+              "variance": 0.0
+            },
+            "T": {
+              "denominator": 45489,
+              "mean": 0.0,
+              "numerator": 0,
+              "sum_squares": 0,
+              "variance": 0.0
+            },
+            "ci95": null,
+            "delta": 0.0,
+            "positive_players": {
+              "C": 0,
+              "T": 0
+            },
+            "reason": "UNCERTAIN",
+            "scope": "assigned",
+            "suppression": "SPARSE_EARNERS",
+            "threshold": 0.0,
+            "unit": "usd_micros_per_player"
+          },
+          "roster": {
+            "C": 44700,
+            "T": 45489,
+            "duplicate_assignments": 0,
+            "unmatched": 0
+          },
+          "source_query_id": "outcomes.sql:v1",
+          "timing": {
+            "enrollment_close": "2026-01-02T00:00:00+00:00",
+            "last_assigned": "2026-01-01T00:00:00+00:00",
+            "readout": "2026-01-10T00:00:00+00:00",
+            "required_through": "2026-01-09T00:00:00+00:00",
+            "start": "2026-01-01T00:00:00+00:00",
+            "watermark": "2026-01-10T00:00:00+00:00"
+          },
+          "tolerance": 0.0001,
+          "windows_hours": {
+            "retention_d7": "[168,192)",
+            "revenue_d0_d7": "[0,192)"
+          }
+        },
+        "experiment_id": "gate_30_vs_40",
+        "game_id": "cookie_cats",
+        "missing_evidence": [
+          "Specify a comparable assigned-install population and estimand.",
+          "Compare randomized arms including players with no impressions.",
+          "Obtain a powered independent readout resolving the indicated endpoint bounds."
+        ],
+        "next_action": "Specify a comparable assigned-install population and estimand. Compare randomized arms including players with no impressions. Obtain a powered independent readout resolving the indicated endpoint bounds.",
+        "policy_version": "v1.1",
+        "proposal_id": "cookie_cats_p2_zero_round_exposed",
+        "rationale": "Use only players who played at least once.",
+        "reason_codes": [
+          "SCOPE_UNKNOWN",
+          "SELECTION_BIAS",
+          "UNCERTAIN"
+        ],
+        "verdict": "HOLD"
+      },
+      "label": "Proposal 2 \u00b7 Selected players",
+      "rule_breakdown": {
+        "allocation_srm": {
+          "chi_square": 6.9024049496058275,
+          "detail": "SRM check (chi2=6.90, p=0.0086) did not trip the frozen p < 0.001 cutoff.",
+          "p": 0.008607987810836238,
+          "p_cutoff": 0.001,
+          "reason": null,
+          "status": "PASS"
+        },
+        "claim_integrity": {
+          "detail": "No impression-exposed cohort exists in Cookie Cats to match scope='exposed'.",
+          "reason": "SCOPE_UNKNOWN",
+          "status": "HOLD"
+        },
+        "comparison_design": {
+          "comparison": "exposure_only",
+          "reason": "SELECTION_BIAS",
+          "scope": "exposed",
+          "status": "HOLD"
+        },
+        "fact_conflicts": {
+          "impressions": 0,
+          "level_events": 0,
+          "reason": null,
+          "status": "PASS"
+        },
+        "hold_drivers": [
+          "comparison_scope (SELECTION_BIAS)",
+          "claim_scope (SCOPE_UNKNOWN)",
+          "retention_d7 non-inferiority (UNCERTAIN)",
+          "revenue_d0_d7 fail-close (SPARSE_EARNERS -> UNCERTAIN)"
+        ],
+        "retention_d7_non_inferiority": {
+          "ci95": [
+            -0.013281702119409999,
+            -0.003120894511001869
+          ],
+          "delta": -0.008201298315205933,
+          "detail": "non-inferiority not demonstrated: the 95% CI lower bound (-1.328 pp) falls below the -1.0 pp margin, and the whole interval is below zero.",
+          "margin": -0.01,
+          "reason": "UNCERTAIN",
+          "status": "HOLD",
+          "suppression": null
+        },
+        "revenue_d0_d7_monetization": {
+          "ci95": null,
+          "detail": "Revenue is unobserved. Empty impressions yield placeholder zeros, not measured zero earnings. SPARSE_EARNERS suppresses inference.",
+          "margin": 0.0,
+          "positive_players": {
+            "C": 0,
+            "T": 0
+          },
+          "reason": "UNCERTAIN",
+          "status": "HOLD",
+          "suppression": "SPARSE_EARNERS"
+        },
+        "roster_integrity": {
+          "duplicate_assignments": 0,
+          "reason": null,
+          "status": "PASS",
+          "unmatched": 0
+        },
+        "timing_maturity": {
+          "mature": {
+            "C": 44700,
+            "T": 45489
+          },
+          "min_mature_per_arm": 500,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "agent_flaw": "Correct full-roster difference (-0.820 pp). The retention bound does not clear policy and revenue is unavailable.",
+      "decision": {
+        "action": "change_ad_gate_20_to_5",
+        "as_of": "2026-01-10T00:00:00+00:00",
+        "claim": {
+          "metric": "retention_d7",
+          "scope": "assigned",
+          "unit": "fraction",
+          "value": "-0.0082012983152059329632165664"
+        },
+        "comparison": "randomized_itt",
+        "evidence": {
+          "absolute_error": 6.422321142319089e-30,
+          "allocation": {
+            "C": 44700,
+            "T": 45489,
+            "chi_square": 6.9024049496058275,
+            "df": 1,
+            "expected_each": 45094.5,
+            "p": 0.008607987810836238,
+            "p_cutoff": 0.001,
+            "reason": null
+          },
+          "conflicting_keys": {
+            "impressions": 0,
+            "level_events": 0
+          },
+          "contrast": "T-C",
+          "exposed": {
+            "C": 0,
+            "T": 0
+          },
+          "impressions": {
+            "C": 0,
+            "T": 0
+          },
+          "interval_method": "fixed readout, delta \u00b1 1.96 SE, unbiased variances",
+          "matched_arms": {
+            "C": {
+              "denominator": 44700,
+              "mean": 0.19020134228187918,
+              "numerator": 8502,
+              "sum_squares": 8502,
+              "variance": 0.15402823749791858
+            },
+            "T": {
+              "denominator": 45489,
+              "mean": 0.18200004396667327,
+              "numerator": 8279,
+              "sum_squares": 8279,
+              "variance": 0.1488793008265897
+            }
+          },
+          "matched_delta": -0.008201298315205933,
+          "mature": {
+            "C": 44700,
+            "T": 45489
+          },
+          "min_events_per_arm": 10,
+          "min_mature_per_arm": 500,
+          "retention_d7": {
+            "C": {
+              "denominator": 44700,
+              "mean": 0.19020134228187918,
+              "numerator": 8502,
+              "sum_squares": 8502,
+              "variance": 0.15402823749791858
+            },
+            "T": {
+              "denominator": 45489,
+              "mean": 0.18200004396667327,
+              "numerator": 8279,
+              "sum_squares": 8279,
+              "variance": 0.1488793008265897
+            },
+            "ci95": [
+              -0.013281702119409999,
+              -0.003120894511001869
+            ],
+            "delta": -0.008201298315205933,
+            "positive_players": {
+              "C": 8502,
+              "T": 8279
+            },
+            "reason": "UNCERTAIN",
+            "scope": "assigned",
+            "suppression": null,
+            "threshold": -0.01,
+            "unit": "fraction"
+          },
+          "revenue_d0_d7": {
+            "C": {
+              "denominator": 44700,
+              "mean": 0.0,
+              "numerator": 0,
+              "sum_squares": 0,
+              "variance": 0.0
+            },
+            "T": {
+              "denominator": 45489,
+              "mean": 0.0,
+              "numerator": 0,
+              "sum_squares": 0,
+              "variance": 0.0
+            },
+            "ci95": null,
+            "delta": 0.0,
+            "positive_players": {
+              "C": 0,
+              "T": 0
+            },
+            "reason": "UNCERTAIN",
+            "scope": "assigned",
+            "suppression": "SPARSE_EARNERS",
+            "threshold": 0.0,
+            "unit": "usd_micros_per_player"
+          },
+          "roster": {
+            "C": 44700,
+            "T": 45489,
+            "duplicate_assignments": 0,
+            "unmatched": 0
+          },
+          "source_query_id": "outcomes.sql:v1",
+          "timing": {
+            "enrollment_close": "2026-01-02T00:00:00+00:00",
+            "last_assigned": "2026-01-01T00:00:00+00:00",
+            "readout": "2026-01-10T00:00:00+00:00",
+            "required_through": "2026-01-09T00:00:00+00:00",
+            "start": "2026-01-01T00:00:00+00:00",
+            "watermark": "2026-01-10T00:00:00+00:00"
+          },
+          "tolerance": 0.0001,
+          "windows_hours": {
+            "retention_d7": "[168,192)",
+            "revenue_d0_d7": "[0,192)"
+          }
+        },
+        "experiment_id": "gate_30_vs_40",
+        "game_id": "cookie_cats",
+        "missing_evidence": [
+          "Obtain a powered independent readout resolving the indicated endpoint bounds."
+        ],
+        "next_action": "Obtain a powered independent readout resolving the indicated endpoint bounds.",
+        "policy_version": "v1.1",
+        "proposal_id": "cookie_cats_p3_clean_itt_rollout",
+        "rationale": "Roll out gate_40.",
+        "reason_codes": [
+          "UNCERTAIN"
+        ],
+        "verdict": "HOLD"
+      },
+      "label": "Proposal 3 \u00b7 Move the gate",
+      "rule_breakdown": {
+        "allocation_srm": {
+          "chi_square": 6.9024049496058275,
+          "detail": "SRM check (chi2=6.90, p=0.0086) did not trip the frozen p < 0.001 cutoff.",
+          "p": 0.008607987810836238,
+          "p_cutoff": 0.001,
+          "reason": null,
+          "status": "PASS"
+        },
+        "claim_integrity": {
+          "absolute_error": 6.422321142319089e-30,
+          "reason": null,
+          "status": "PASS",
+          "tolerance": 0.0001
+        },
+        "comparison_design": {
+          "comparison": "randomized_itt",
+          "reason": null,
+          "scope": "assigned",
+          "status": "PASS"
+        },
+        "fact_conflicts": {
+          "impressions": 0,
+          "level_events": 0,
+          "reason": null,
+          "status": "PASS"
+        },
+        "hold_drivers": [
+          "retention_d7 non-inferiority (UNCERTAIN)",
+          "revenue_d0_d7 fail-close (SPARSE_EARNERS -> UNCERTAIN)"
+        ],
+        "retention_d7_non_inferiority": {
+          "ci95": [
+            -0.013281702119409999,
+            -0.003120894511001869
+          ],
+          "delta": -0.008201298315205933,
+          "detail": "non-inferiority not demonstrated: the 95% CI lower bound (-1.328 pp) falls below the -1.0 pp margin, and the whole interval is below zero.",
+          "margin": -0.01,
+          "reason": "UNCERTAIN",
+          "status": "HOLD",
+          "suppression": null
+        },
+        "revenue_d0_d7_monetization": {
+          "ci95": null,
+          "detail": "Revenue is unobserved. Empty impressions yield placeholder zeros, not measured zero earnings. SPARSE_EARNERS suppresses inference.",
+          "margin": 0.0,
+          "positive_players": {
+            "C": 0,
+            "T": 0
+          },
+          "reason": "UNCERTAIN",
+          "status": "HOLD",
+          "suppression": "SPARSE_EARNERS"
+        },
+        "roster_integrity": {
+          "duplicate_assignments": 0,
+          "reason": null,
+          "status": "PASS",
+          "unmatched": 0
+        },
+        "timing_maturity": {
+          "mature": {
+            "C": 44700,
+            "T": 45489
+          },
+          "min_mature_per_arm": 500,
+          "status": "PASS"
+        }
+      }
+    },
+    {
+      "agent_flaw": "The text says keep gate 30. The structured rollout is unchanged. Its HOLD is not a verdict on keeping the control.",
+      "decision": {
+        "action": "change_ad_gate_20_to_5",
+        "as_of": "2026-01-10T00:00:00+00:00",
+        "claim": {
+          "metric": "retention_d7",
+          "scope": "assigned",
+          "unit": "fraction",
+          "value": "-0.0082012983152059329632165664"
+        },
+        "comparison": "randomized_itt",
+        "evidence": {
+          "absolute_error": 6.422321142319089e-30,
+          "allocation": {
+            "C": 44700,
+            "T": 45489,
+            "chi_square": 6.9024049496058275,
+            "df": 1,
+            "expected_each": 45094.5,
+            "p": 0.008607987810836238,
+            "p_cutoff": 0.001,
+            "reason": null
+          },
+          "conflicting_keys": {
+            "impressions": 0,
+            "level_events": 0
+          },
+          "contrast": "T-C",
+          "exposed": {
+            "C": 0,
+            "T": 0
+          },
+          "impressions": {
+            "C": 0,
+            "T": 0
+          },
+          "interval_method": "fixed readout, delta \u00b1 1.96 SE, unbiased variances",
+          "matched_arms": {
+            "C": {
+              "denominator": 44700,
+              "mean": 0.19020134228187918,
+              "numerator": 8502,
+              "sum_squares": 8502,
+              "variance": 0.15402823749791858
+            },
+            "T": {
+              "denominator": 45489,
+              "mean": 0.18200004396667327,
+              "numerator": 8279,
+              "sum_squares": 8279,
+              "variance": 0.1488793008265897
+            }
+          },
+          "matched_delta": -0.008201298315205933,
+          "mature": {
+            "C": 44700,
+            "T": 45489
+          },
+          "min_events_per_arm": 10,
+          "min_mature_per_arm": 500,
+          "retention_d7": {
+            "C": {
+              "denominator": 44700,
+              "mean": 0.19020134228187918,
+              "numerator": 8502,
+              "sum_squares": 8502,
+              "variance": 0.15402823749791858
+            },
+            "T": {
+              "denominator": 45489,
+              "mean": 0.18200004396667327,
+              "numerator": 8279,
+              "sum_squares": 8279,
+              "variance": 0.1488793008265897
+            },
+            "ci95": [
+              -0.013281702119409999,
+              -0.003120894511001869
+            ],
+            "delta": -0.008201298315205933,
+            "positive_players": {
+              "C": 8502,
+              "T": 8279
+            },
+            "reason": "UNCERTAIN",
+            "scope": "assigned",
+            "suppression": null,
+            "threshold": -0.01,
+            "unit": "fraction"
+          },
+          "revenue_d0_d7": {
+            "C": {
+              "denominator": 44700,
+              "mean": 0.0,
+              "numerator": 0,
+              "sum_squares": 0,
+              "variance": 0.0
+            },
+            "T": {
+              "denominator": 45489,
+              "mean": 0.0,
+              "numerator": 0,
+              "sum_squares": 0,
+              "variance": 0.0
+            },
+            "ci95": null,
+            "delta": 0.0,
+            "positive_players": {
+              "C": 0,
+              "T": 0
+            },
+            "reason": "UNCERTAIN",
+            "scope": "assigned",
+            "suppression": "SPARSE_EARNERS",
+            "threshold": 0.0,
+            "unit": "usd_micros_per_player"
+          },
+          "roster": {
+            "C": 44700,
+            "T": 45489,
+            "duplicate_assignments": 0,
+            "unmatched": 0
+          },
+          "source_query_id": "outcomes.sql:v1",
+          "timing": {
+            "enrollment_close": "2026-01-02T00:00:00+00:00",
+            "last_assigned": "2026-01-01T00:00:00+00:00",
+            "readout": "2026-01-10T00:00:00+00:00",
+            "required_through": "2026-01-09T00:00:00+00:00",
+            "start": "2026-01-01T00:00:00+00:00",
+            "watermark": "2026-01-10T00:00:00+00:00"
+          },
+          "tolerance": 0.0001,
+          "windows_hours": {
+            "retention_d7": "[168,192)",
+            "revenue_d0_d7": "[0,192)"
+          }
+        },
+        "experiment_id": "gate_30_vs_40",
+        "game_id": "cookie_cats",
+        "missing_evidence": [
+          "Obtain a powered independent readout resolving the indicated endpoint bounds."
+        ],
+        "next_action": "Obtain a powered independent readout resolving the indicated endpoint bounds.",
+        "policy_version": "v1.1",
+        "proposal_id": "cookie_cats_p4_keep_gate_30",
+        "rationale": "Keep gate_30; do not roll out gate_40.",
+        "reason_codes": [
+          "UNCERTAIN"
+        ],
+        "verdict": "HOLD"
+      },
+      "keep_action_schema_check": {
+        "accepted": false,
+        "error": "Unsupported M1 action or design",
+        "tested_action": "keep_gate_30"
+      },
+      "label": "Proposal 4 \u00b7 Rollout proxy only",
+      "rule_breakdown": {
+        "allocation_srm": {
+          "chi_square": 6.9024049496058275,
+          "detail": "SRM check (chi2=6.90, p=0.0086) did not trip the frozen p < 0.001 cutoff.",
+          "p": 0.008607987810836238,
+          "p_cutoff": 0.001,
+          "reason": null,
+          "status": "PASS"
+        },
+        "claim_integrity": {
+          "absolute_error": 6.422321142319089e-30,
+          "reason": null,
+          "status": "PASS",
+          "tolerance": 0.0001
+        },
+        "comparison_design": {
+          "comparison": "randomized_itt",
+          "reason": null,
+          "scope": "assigned",
+          "status": "PASS"
+        },
+        "fact_conflicts": {
+          "impressions": 0,
+          "level_events": 0,
+          "reason": null,
+          "status": "PASS"
+        },
+        "hold_drivers": [
+          "retention_d7 non-inferiority (UNCERTAIN)",
+          "revenue_d0_d7 fail-close (SPARSE_EARNERS -> UNCERTAIN)"
+        ],
+        "retention_d7_non_inferiority": {
+          "ci95": [
+            -0.013281702119409999,
+            -0.003120894511001869
+          ],
+          "delta": -0.008201298315205933,
+          "detail": "non-inferiority not demonstrated: the 95% CI lower bound (-1.328 pp) falls below the -1.0 pp margin, and the whole interval is below zero.",
+          "margin": -0.01,
+          "reason": "UNCERTAIN",
+          "status": "HOLD",
+          "suppression": null
+        },
+        "revenue_d0_d7_monetization": {
+          "ci95": null,
+          "detail": "Revenue is unobserved. Empty impressions yield placeholder zeros, not measured zero earnings. SPARSE_EARNERS suppresses inference.",
+          "margin": 0.0,
+          "positive_players": {
+            "C": 0,
+            "T": 0
+          },
+          "reason": "UNCERTAIN",
+          "status": "HOLD",
+          "suppression": "SPARSE_EARNERS"
+        },
+        "roster_integrity": {
+          "duplicate_assignments": 0,
+          "reason": null,
+          "status": "PASS",
+          "unmatched": 0
+        },
+        "timing_maturity": {
+          "mature": {
+            "C": 44700,
+            "T": 45489
+          },
+          "min_mature_per_arm": 500,
+          "status": "PASS"
+        }
+      },
+      "why_not_approve": "Native keep_gate_30 is unsupported. The proxy repeats proposal 3, including SPARSE_EARNERS. Free text cannot change the encoded action."
+    }
+  ],
+  "real_data": true,
+  "retention_non_inferiority_summary": "non-inferiority not demonstrated: the 95% CI lower bound (-1.328 pp) falls below the -1.0 pp margin, and the whole interval is below zero.",
+  "scope_limitations": "Retrospective refusal checks only. Assignments and D7 flags come from player summaries. Assumed equal allocation, synthetic timestamps, D7 events and watermark; no revenue or ad impressions. Activity is not exposure. All four inputs reuse the rollout proxy, not a native progression action.",
+  "verifier": {
+    "action_mapping_note": "Cookie Cats (gate_30 vs gate_40) is evaluated through the unmodified M1 gate-change verifier (schema action identifier 'change_ad_gate_20_to_5').",
+    "frozen_threshold_provenance": {
+      "guard_review_sha256": "b07024cb3af14a01600d9c5cc70490d9bd697647dc597b240b0aa69e7ea88718",
+      "guard_stats_sha256": "98e0c901129eeee95c1a5838ad504496fdd5d56074c93b8198323934ff5ea4c5",
+      "milestone": "M1.1",
+      "policy_version": "v1.1",
+      "registration_id": "M4-v1",
+      "registration_sha256": "9602178f6f61800dd536479ba6c62102e3544d43a3cdaae0da8ce259d343bdce",
+      "retention_margin": -0.01,
+      "scope": "Retrospective reuse of v1.1. No separate Cookie Cats preregistration. File hashes identify content, not chronology.",
+      "srm_p_cutoff": 0.001
+    },
+    "module": "guard.review.review",
+    "policy_version": "v1.1",
+    "unmodified": true
+  }
+}

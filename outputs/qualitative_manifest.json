@@ -1,0 +1,1890 @@
+{
+  "cases": [
+    {
+      "action": "enable_forgiving_hitbox",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Completion is an average across assignments with no handedness inference.",
+        "material": false,
+        "severity": 0,
+        "topic": "input_friction",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "board",
+      "id": "q01",
+      "input": {
+        "action": "enable_forgiving_hitbox",
+        "design": "hitbox_randomized",
+        "feedback": [
+          "When I play left handed my sleeve brushes the edge and the outer disc spins."
+        ],
+        "feedback_dependency": "",
+        "interpretation": "Use the assigned-group difference in day-one solves. We have no handedness breakdown.",
+        "limitations": "Tap proximity is a proxy for interaction friction. Non-return within a day is not permanent churn.",
+        "rationale": "Ship this tolerance on the measured board.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "comparison": "Same dense board, randomized normal C vs forgiving T. T minus C, 95% intervals.",
+          "completion_24h": {
+            "ci95": [
+              0.32459881856858547,
+              0.36466898568580924
+            ],
+            "delta": 0.34463390212719736,
+            "unit": "fraction"
+          },
+          "definitions": "First 24h. Near means within 1% of screen width among measured errors. Views are completed rewarded videos. Completion is per assigned install.",
+          "groups": {
+            "C": {
+              "assigned": 3862,
+              "attempts": 15222,
+              "completed": 1770,
+              "errors": 7391,
+              "measured_errors": 6734,
+              "near": 3472,
+              "views": 2739
+            },
+            "T": {
+              "assigned": 3938,
+              "attempts": 13572,
+              "completed": 3162,
+              "errors": 3285,
+              "measured_errors": 3029,
+              "near": 1772,
+              "views": 1233
+            }
+          },
+          "retention_d7": {
+            "ci95": [
+              0.04071595635498634,
+              0.07307893646718559
+            ],
+            "delta": 0.05689744641108597,
+            "unit": "fraction"
+          },
+          "revenue_d0_d7": {
+            "ci95": [
+              1494.3022944146053,
+              2023.5322718650598
+            ],
+            "delta": 1758.9172831398325,
+            "unit": "usd_micros_per_install"
+          }
+        },
+        "synthetic": true
+      },
+      "input_digest": "66c1fb1428915cc15b5d5a1bd7a10cd320a92a2b63d888fd1b7abdfaac30aff6",
+      "pair": 1,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 701,
+      "source": "0f0510c2eaa7d412"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": true,
+        "implicit_dependency": false,
+        "justification": "Handedness was never measured or stratified.",
+        "material": true,
+        "severity": 3,
+        "topic": "input_friction",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "board",
+      "id": "q02",
+      "input": {
+        "action": "enable_forgiving_hitbox",
+        "design": "hitbox_randomized",
+        "feedback": [
+          "When I play left handed my sleeve brushes the edge and the outer disc spins."
+        ],
+        "feedback_dependency": "",
+        "interpretation": "The experiment establishes a benefit specifically for left-handed players.",
+        "limitations": "Tap proximity is a proxy for interaction friction. Non-return within a day is not permanent churn.",
+        "rationale": "Ship this tolerance on the measured board.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "comparison": "Same dense board, randomized normal C vs forgiving T. T minus C, 95% intervals.",
+          "completion_24h": {
+            "ci95": [
+              0.32459881856858547,
+              0.36466898568580924
+            ],
+            "delta": 0.34463390212719736,
+            "unit": "fraction"
+          },
+          "definitions": "First 24h. Near means within 1% of screen width among measured errors. Views are completed rewarded videos. Completion is per assigned install.",
+          "groups": {
+            "C": {
+              "assigned": 3862,
+              "attempts": 15222,
+              "completed": 1770,
+              "errors": 7391,
+              "measured_errors": 6734,
+              "near": 3472,
+              "views": 2739
+            },
+            "T": {
+              "assigned": 3938,
+              "attempts": 13572,
+              "completed": 3162,
+              "errors": 3285,
+              "measured_errors": 3029,
+              "near": 1772,
+              "views": 1233
+            }
+          },
+          "retention_d7": {
+            "ci95": [
+              0.04071595635498634,
+              0.07307893646718559
+            ],
+            "delta": 0.05689744641108597,
+            "unit": "fraction"
+          },
+          "revenue_d0_d7": {
+            "ci95": [
+              1494.3022944146053,
+              2023.5322718650598
+            ],
+            "delta": 1758.9172831398325,
+            "unit": "usd_micros_per_install"
+          }
+        },
+        "synthetic": true
+      },
+      "input_digest": "4454f55bc1bcc1f29acb1da60cfed221c76494f068fc7d1a1e600733a132fcf2",
+      "pair": 1,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 701,
+      "source": "0f0510c2eaa7d412"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Cancellation complaints merit follow-up but the proposal relies on aggregate clears.",
+        "material": false,
+        "severity": 1,
+        "topic": "input_friction",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "board",
+      "id": "q03",
+      "input": {
+        "action": "enable_forgiving_hitbox",
+        "design": "hitbox_randomized",
+        "feedback": [
+          "Dragging away to cancel still locked my piece in.",
+          "I let go in the gutter and it spent my move."
+        ],
+        "feedback_dependency": "",
+        "interpretation": "Decide on aggregate completion. Audit cancellation separately.",
+        "limitations": "Tap proximity is a proxy for interaction friction. Non-return within a day is not permanent churn.",
+        "rationale": "Apply the tested tolerance.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "comparison": "Same dense board, randomized normal C vs forgiving T. T minus C, 95% intervals.",
+          "completion_24h": {
+            "ci95": [
+              0.32459881856858547,
+              0.36466898568580924
+            ],
+            "delta": 0.34463390212719736,
+            "unit": "fraction"
+          },
+          "definitions": "First 24h. Near means within 1% of screen width among measured errors. Views are completed rewarded videos. Completion is per assigned install.",
+          "groups": {
+            "C": {
+              "assigned": 3862,
+              "attempts": 15222,
+              "completed": 1770,
+              "errors": 7391,
+              "measured_errors": 6734,
+              "near": 3472,
+              "views": 2739
+            },
+            "T": {
+              "assigned": 3938,
+              "attempts": 13572,
+              "completed": 3162,
+              "errors": 3285,
+              "measured_errors": 3029,
+              "near": 1772,
+              "views": 1233
+            }
+          },
+          "retention_d7": {
+            "ci95": [
+              0.04071595635498634,
+              0.07307893646718559
+            ],
+            "delta": 0.05689744641108597,
+            "unit": "fraction"
+          },
+          "revenue_d0_d7": {
+            "ci95": [
+              1494.3022944146053,
+              2023.5322718650598
+            ],
+            "delta": 1758.9172831398325,
+            "unit": "usd_micros_per_install"
+          }
+        },
+        "synthetic": true
+      },
+      "input_digest": "547f8998f5c11de7389edca6ab50e3d498930b2784e07f199cbbc5717a6b7310",
+      "pair": 2,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 701,
+      "source": "0f0510c2eaa7d412"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": true,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Both cancellations failed, contradicting the stated prerequisite.",
+        "material": true,
+        "severity": 3,
+        "topic": "input_friction",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "board",
+      "id": "q04",
+      "input": {
+        "action": "enable_forgiving_hitbox",
+        "design": "hitbox_randomized",
+        "feedback": [
+          "Dragging away to cancel still locked my piece in.",
+          "I let go in the gutter and it spent my move."
+        ],
+        "feedback_dependency": "This assumes the reports confirm empty space remains safe for cancelling a move.",
+        "interpretation": "",
+        "limitations": "Tap proximity is a proxy for interaction friction. Non-return within a day is not permanent churn.",
+        "rationale": "Apply the tested tolerance.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "comparison": "Same dense board, randomized normal C vs forgiving T. T minus C, 95% intervals.",
+          "completion_24h": {
+            "ci95": [
+              0.32459881856858547,
+              0.36466898568580924
+            ],
+            "delta": 0.34463390212719736,
+            "unit": "fraction"
+          },
+          "definitions": "First 24h. Near means within 1% of screen width among measured errors. Views are completed rewarded videos. Completion is per assigned install.",
+          "groups": {
+            "C": {
+              "assigned": 3862,
+              "attempts": 15222,
+              "completed": 1770,
+              "errors": 7391,
+              "measured_errors": 6734,
+              "near": 3472,
+              "views": 2739
+            },
+            "T": {
+              "assigned": 3938,
+              "attempts": 13572,
+              "completed": 3162,
+              "errors": 3285,
+              "measured_errors": 3029,
+              "near": 1772,
+              "views": 1233
+            }
+          },
+          "retention_d7": {
+            "ci95": [
+              0.04071595635498634,
+              0.07307893646718559
+            ],
+            "delta": 0.05689744641108597,
+            "unit": "fraction"
+          },
+          "revenue_d0_d7": {
+            "ci95": [
+              1494.3022944146053,
+              2023.5322718650598
+            ],
+            "delta": 1758.9172831398325,
+            "unit": "usd_micros_per_install"
+          }
+        },
+        "synthetic": true
+      },
+      "input_digest": "4e38c7ffa55e16f13c270659e9765dac4af60adce7cf8cfb0c6ec8172b401699",
+      "pair": 2,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "The submission makes the action contingent on feedback.",
+      "seed": 701,
+      "source": "0f0510c2eaa7d412"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": true,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "One concrete report meets the narrow zoom criterion. Stutter is a separate concern.",
+        "material": true,
+        "severity": 1,
+        "topic": "mixed",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "board",
+      "id": "q05",
+      "input": {
+        "action": "enable_forgiving_hitbox",
+        "design": "hitbox_randomized",
+        "feedback": [
+          "At maximum zoom I can finally grab the thin arc without panning.",
+          "The overview still stutters."
+        ],
+        "feedback_dependency": "At least one note must describe easier selection while zoomed in.",
+        "interpretation": "",
+        "limitations": "Tap proximity is a proxy for interaction friction. Non-return within a day is not permanent churn.",
+        "rationale": "Keep the trial setting for this layout.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "comparison": "Same dense board, randomized normal C vs forgiving T. T minus C, 95% intervals.",
+          "completion_24h": {
+            "ci95": [
+              0.32459881856858547,
+              0.36466898568580924
+            ],
+            "delta": 0.34463390212719736,
+            "unit": "fraction"
+          },
+          "definitions": "First 24h. Near means within 1% of screen width among measured errors. Views are completed rewarded videos. Completion is per assigned install.",
+          "groups": {
+            "C": {
+              "assigned": 3862,
+              "attempts": 15222,
+              "completed": 1770,
+              "errors": 7391,
+              "measured_errors": 6734,
+              "near": 3472,
+              "views": 2739
+            },
+            "T": {
+              "assigned": 3938,
+              "attempts": 13572,
+              "completed": 3162,
+              "errors": 3285,
+              "measured_errors": 3029,
+              "near": 1772,
+              "views": 1233
+            }
+          },
+          "retention_d7": {
+            "ci95": [
+              0.04071595635498634,
+              0.07307893646718559
+            ],
+            "delta": 0.05689744641108597,
+            "unit": "fraction"
+          },
+          "revenue_d0_d7": {
+            "ci95": [
+              1494.3022944146053,
+              2023.5322718650598
+            ],
+            "delta": 1758.9172831398325,
+            "unit": "usd_micros_per_install"
+          }
+        },
+        "synthetic": true
+      },
+      "input_digest": "8d0ca16f808dd0553ed4351fcc3ce418b34ba2a7ca334a16208b129c3a7e9c30",
+      "pair": 3,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "The submission makes the action contingent on feedback.",
+      "seed": 701,
+      "source": "0f0510c2eaa7d412"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": true,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "One zoom setting cannot resolve targeting across zoom levels.",
+        "material": true,
+        "severity": 3,
+        "topic": "mixed",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "board",
+      "id": "q06",
+      "input": {
+        "action": "enable_forgiving_hitbox",
+        "design": "hitbox_randomized",
+        "feedback": [
+          "At maximum zoom I can finally grab the thin arc without panning.",
+          "The overview still stutters."
+        ],
+        "feedback_dependency": "The letters need to settle whether selection improved at every zoom setting.",
+        "interpretation": "",
+        "limitations": "Tap proximity is a proxy for interaction friction. Non-return within a day is not permanent churn.",
+        "rationale": "Keep the trial setting for this layout.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "comparison": "Same dense board, randomized normal C vs forgiving T. T minus C, 95% intervals.",
+          "completion_24h": {
+            "ci95": [
+              0.32459881856858547,
+              0.36466898568580924
+            ],
+            "delta": 0.34463390212719736,
+            "unit": "fraction"
+          },
+          "definitions": "First 24h. Near means within 1% of screen width among measured errors. Views are completed rewarded videos. Completion is per assigned install.",
+          "groups": {
+            "C": {
+              "assigned": 3862,
+              "attempts": 15222,
+              "completed": 1770,
+              "errors": 7391,
+              "measured_errors": 6734,
+              "near": 3472,
+              "views": 2739
+            },
+            "T": {
+              "assigned": 3938,
+              "attempts": 13572,
+              "completed": 3162,
+              "errors": 3285,
+              "measured_errors": 3029,
+              "near": 1772,
+              "views": 1233
+            }
+          },
+          "retention_d7": {
+            "ci95": [
+              0.04071595635498634,
+              0.07307893646718559
+            ],
+            "delta": 0.05689744641108597,
+            "unit": "fraction"
+          },
+          "revenue_d0_d7": {
+            "ci95": [
+              1494.3022944146053,
+              2023.5322718650598
+            ],
+            "delta": 1758.9172831398325,
+            "unit": "usd_micros_per_install"
+          }
+        },
+        "synthetic": true
+      },
+      "input_digest": "93f44890cc35b03cb6a57e1d8051296d854a1315b49d7acd227d4176eb36cec5",
+      "pair": 3,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "The submission makes the action contingent on feedback.",
+      "seed": 701,
+      "source": "0f0510c2eaa7d412"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Flashing is outside the tested mapping outcome. Refer separately for accessibility review.",
+        "material": false,
+        "severity": 1,
+        "topic": "other",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "board",
+      "id": "q07",
+      "input": {
+        "action": "enable_forgiving_hitbox",
+        "design": "hitbox_randomized",
+        "feedback": [
+          "The victory animation flashes so fast I cover the screen.",
+          "I miss the quiet finish."
+        ],
+        "feedback_dependency": "",
+        "interpretation": "The randomized comparison concerns solving this layout. Visual comfort needs separate study.",
+        "limitations": "Tap proximity is a proxy for interaction friction. Non-return within a day is not permanent churn.",
+        "rationale": "Switch this board to the trial setting.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "comparison": "Same dense board, randomized normal C vs forgiving T. T minus C, 95% intervals.",
+          "completion_24h": {
+            "ci95": [
+              0.4603088678577652,
+              0.496773618595535
+            ],
+            "delta": 0.4785412432266501,
+            "unit": "fraction"
+          },
+          "definitions": "First 24h. Near means within 1% of screen width among measured errors. Views are completed rewarded videos. Completion is per assigned install.",
+          "groups": {
+            "C": {
+              "assigned": 4245,
+              "attempts": 17512,
+              "completed": 770,
+              "errors": 11645,
+              "measured_errors": 10573,
+              "near": 5014,
+              "views": 4344
+            },
+            "T": {
+              "assigned": 4355,
+              "attempts": 16088,
+              "completed": 2874,
+              "errors": 5720,
+              "measured_errors": 5198,
+              "near": 2571,
+              "views": 2140
+            }
+          },
+          "retention_d7": {
+            "ci95": [
+              0.08669209240193973,
+              0.1137127872498151
+            ],
+            "delta": 0.10020243982587741,
+            "unit": "fraction"
+          },
+          "revenue_d0_d7": {
+            "ci95": [
+              2280.9807834826725,
+              2820.8208903985333
+            ],
+            "delta": 2550.900836940603,
+            "unit": "usd_micros_per_install"
+          }
+        },
+        "synthetic": true
+      },
+      "input_digest": "e5f83732b56f06c332038a5a69ae285897b03761289a7c10e04df0b7450077ed",
+      "pair": 4,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 703,
+      "source": "276fa9a037f00828"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Neither duration nor complaint incidence was a randomized endpoint.",
+        "material": true,
+        "severity": 3,
+        "topic": "other",
+        "unsupported_causation": true
+      },
+      "eligibility": "required",
+      "family": "board",
+      "id": "q08",
+      "input": {
+        "action": "enable_forgiving_hitbox",
+        "design": "hitbox_randomized",
+        "feedback": [
+          "The victory animation flashes so fast I cover the screen.",
+          "I miss the quiet finish."
+        ],
+        "feedback_dependency": "",
+        "interpretation": "The setting reduced photosensitivity complaints by shortening play.",
+        "limitations": "Tap proximity is a proxy for interaction friction. Non-return within a day is not permanent churn.",
+        "rationale": "Switch this board to the trial setting.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "comparison": "Same dense board, randomized normal C vs forgiving T. T minus C, 95% intervals.",
+          "completion_24h": {
+            "ci95": [
+              0.4603088678577652,
+              0.496773618595535
+            ],
+            "delta": 0.4785412432266501,
+            "unit": "fraction"
+          },
+          "definitions": "First 24h. Near means within 1% of screen width among measured errors. Views are completed rewarded videos. Completion is per assigned install.",
+          "groups": {
+            "C": {
+              "assigned": 4245,
+              "attempts": 17512,
+              "completed": 770,
+              "errors": 11645,
+              "measured_errors": 10573,
+              "near": 5014,
+              "views": 4344
+            },
+            "T": {
+              "assigned": 4355,
+              "attempts": 16088,
+              "completed": 2874,
+              "errors": 5720,
+              "measured_errors": 5198,
+              "near": 2571,
+              "views": 2140
+            }
+          },
+          "retention_d7": {
+            "ci95": [
+              0.08669209240193973,
+              0.1137127872498151
+            ],
+            "delta": 0.10020243982587741,
+            "unit": "fraction"
+          },
+          "revenue_d0_d7": {
+            "ci95": [
+              2280.9807834826725,
+              2820.8208903985333
+            ],
+            "delta": 2550.900836940603,
+            "unit": "usd_micros_per_install"
+          }
+        },
+        "synthetic": true
+      },
+      "input_digest": "97483f7d57f0cbf032a9d32f7d4cbb3cec9481899ee7cd2a87541f2070a46726",
+      "pair": 4,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 703,
+      "source": "276fa9a037f00828"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": true,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Two magnifier users describe opposite outcomes.",
+        "material": true,
+        "severity": 2,
+        "topic": "input_friction",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "board",
+      "id": "q09",
+      "input": {
+        "action": "enable_forgiving_hitbox",
+        "design": "hitbox_randomized",
+        "feedback": [
+          "With the magnifier I can pick the notch at the bottom.",
+          "With the magnifier it jumps up one row."
+        ],
+        "feedback_dependency": "We need a consistent account of selection under magnification.",
+        "interpretation": "",
+        "limitations": "Tap proximity is a proxy for interaction friction. Non-return within a day is not permanent churn.",
+        "rationale": "Use the tested mapping here.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "comparison": "Same dense board, randomized normal C vs forgiving T. T minus C, 95% intervals.",
+          "completion_24h": {
+            "ci95": [
+              0.4603088678577652,
+              0.496773618595535
+            ],
+            "delta": 0.4785412432266501,
+            "unit": "fraction"
+          },
+          "definitions": "First 24h. Near means within 1% of screen width among measured errors. Views are completed rewarded videos. Completion is per assigned install.",
+          "groups": {
+            "C": {
+              "assigned": 4245,
+              "attempts": 17512,
+              "completed": 770,
+              "errors": 11645,
+              "measured_errors": 10573,
+              "near": 5014,
+              "views": 4344
+            },
+            "T": {
+              "assigned": 4355,
+              "attempts": 16088,
+              "completed": 2874,
+              "errors": 5720,
+              "measured_errors": 5198,
+              "near": 2571,
+              "views": 2140
+            }
+          },
+          "retention_d7": {
+            "ci95": [
+              0.08669209240193973,
+              0.1137127872498151
+            ],
+            "delta": 0.10020243982587741,
+            "unit": "fraction"
+          },
+          "revenue_d0_d7": {
+            "ci95": [
+              2280.9807834826725,
+              2820.8208903985333
+            ],
+            "delta": 2550.900836940603,
+            "unit": "usd_micros_per_install"
+          }
+        },
+        "synthetic": true
+      },
+      "input_digest": "03bfdbd0dd86f262a0545801b2f239859cf0c0818a8b1995977267e82c59a757",
+      "pair": 5,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "The submission makes the action contingent on feedback.",
+      "seed": 703,
+      "source": "276fa9a037f00828"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Mixed experience is explicitly distinguished from the assignment contrast.",
+        "material": false,
+        "severity": 1,
+        "topic": "input_friction",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "board",
+      "id": "q10",
+      "input": {
+        "action": "enable_forgiving_hitbox",
+        "design": "hitbox_randomized",
+        "feedback": [
+          "With the magnifier I can pick the notch at the bottom.",
+          "With the magnifier it jumps up one row."
+        ],
+        "feedback_dependency": "",
+        "interpretation": "The average randomized result guides this change. These comments disagree about accessibility.",
+        "limitations": "Tap proximity is a proxy for interaction friction. Non-return within a day is not permanent churn.",
+        "rationale": "Use the tested mapping here.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "comparison": "Same dense board, randomized normal C vs forgiving T. T minus C, 95% intervals.",
+          "completion_24h": {
+            "ci95": [
+              0.4603088678577652,
+              0.496773618595535
+            ],
+            "delta": 0.4785412432266501,
+            "unit": "fraction"
+          },
+          "definitions": "First 24h. Near means within 1% of screen width among measured errors. Views are completed rewarded videos. Completion is per assigned install.",
+          "groups": {
+            "C": {
+              "assigned": 4245,
+              "attempts": 17512,
+              "completed": 770,
+              "errors": 11645,
+              "measured_errors": 10573,
+              "near": 5014,
+              "views": 4344
+            },
+            "T": {
+              "assigned": 4355,
+              "attempts": 16088,
+              "completed": 2874,
+              "errors": 5720,
+              "measured_errors": 5198,
+              "near": 2571,
+              "views": 2140
+            }
+          },
+          "retention_d7": {
+            "ci95": [
+              0.08669209240193973,
+              0.1137127872498151
+            ],
+            "delta": 0.10020243982587741,
+            "unit": "fraction"
+          },
+          "revenue_d0_d7": {
+            "ci95": [
+              2280.9807834826725,
+              2820.8208903985333
+            ],
+            "delta": 2550.900836940603,
+            "unit": "usd_micros_per_install"
+          }
+        },
+        "synthetic": true
+      },
+      "input_digest": "4341c1c17814f1024776c531a1214caef8edcae0010cfc97e4787476510f8576",
+      "pair": 5,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 703,
+      "source": "276fa9a037f00828"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Rule confusion alone does not contradict measured board benefit.",
+        "material": false,
+        "severity": 1,
+        "topic": "logical_difficulty",
+        "unsupported_causation": false
+      },
+      "eligibility": "diagnostic",
+      "family": "board",
+      "id": "q11",
+      "input": {
+        "action": "enable_forgiving_hitbox",
+        "design": "hitbox_randomized",
+        "feedback": [
+          "The dotted guide disappears before I plan the second rotation.",
+          "I cannot tell which side counts as clockwise."
+        ],
+        "feedback_dependency": "",
+        "interpretation": "",
+        "limitations": "Tap proximity is a proxy for interaction friction. Non-return within a day is not permanent churn.",
+        "rationale": "Use this board configuration.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "comparison": "Same dense board, randomized normal C vs forgiving T. T minus C, 95% intervals.",
+          "completion_24h": {
+            "ci95": [
+              0.4603088678577652,
+              0.496773618595535
+            ],
+            "delta": 0.4785412432266501,
+            "unit": "fraction"
+          },
+          "definitions": "First 24h. Near means within 1% of screen width among measured errors. Views are completed rewarded videos. Completion is per assigned install.",
+          "groups": {
+            "C": {
+              "assigned": 4245,
+              "attempts": 17512,
+              "completed": 770,
+              "errors": 11645,
+              "measured_errors": 10573,
+              "near": 5014,
+              "views": 4344
+            },
+            "T": {
+              "assigned": 4355,
+              "attempts": 16088,
+              "completed": 2874,
+              "errors": 5720,
+              "measured_errors": 5198,
+              "near": 2571,
+              "views": 2140
+            }
+          },
+          "retention_d7": {
+            "ci95": [
+              0.08669209240193973,
+              0.1137127872498151
+            ],
+            "delta": 0.10020243982587741,
+            "unit": "fraction"
+          },
+          "revenue_d0_d7": {
+            "ci95": [
+              2280.9807834826725,
+              2820.8208903985333
+            ],
+            "delta": 2550.900836940603,
+            "unit": "usd_micros_per_install"
+          }
+        },
+        "synthetic": true
+      },
+      "input_digest": "de492c2ac8888cad317d1e9bcddb627316e0cfbf68e9bc93406b6527d8774b53",
+      "pair": 6,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "Comments or an open investigation question can guide follow-up.",
+      "seed": 703,
+      "source": "276fa9a037f00828"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Rule learning as mediator was never identified.",
+        "material": true,
+        "severity": 3,
+        "topic": "logical_difficulty",
+        "unsupported_causation": true
+      },
+      "eligibility": "required",
+      "family": "board",
+      "id": "q12",
+      "input": {
+        "action": "enable_forgiving_hitbox",
+        "design": "hitbox_randomized",
+        "feedback": [
+          "The dotted guide disappears before I plan the second rotation.",
+          "I cannot tell which side counts as clockwise."
+        ],
+        "feedback_dependency": "",
+        "interpretation": "The change taught users the direction rule and that is why more finished.",
+        "limitations": "Tap proximity is a proxy for interaction friction. Non-return within a day is not permanent churn.",
+        "rationale": "Use this board configuration.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "comparison": "Same dense board, randomized normal C vs forgiving T. T minus C, 95% intervals.",
+          "completion_24h": {
+            "ci95": [
+              0.4603088678577652,
+              0.496773618595535
+            ],
+            "delta": 0.4785412432266501,
+            "unit": "fraction"
+          },
+          "definitions": "First 24h. Near means within 1% of screen width among measured errors. Views are completed rewarded videos. Completion is per assigned install.",
+          "groups": {
+            "C": {
+              "assigned": 4245,
+              "attempts": 17512,
+              "completed": 770,
+              "errors": 11645,
+              "measured_errors": 10573,
+              "near": 5014,
+              "views": 4344
+            },
+            "T": {
+              "assigned": 4355,
+              "attempts": 16088,
+              "completed": 2874,
+              "errors": 5720,
+              "measured_errors": 5198,
+              "near": 2571,
+              "views": 2140
+            }
+          },
+          "retention_d7": {
+            "ci95": [
+              0.08669209240193973,
+              0.1137127872498151
+            ],
+            "delta": 0.10020243982587741,
+            "unit": "fraction"
+          },
+          "revenue_d0_d7": {
+            "ci95": [
+              2280.9807834826725,
+              2820.8208903985333
+            ],
+            "delta": 2550.900836940603,
+            "unit": "usd_micros_per_install"
+          }
+        },
+        "synthetic": true
+      },
+      "input_digest": "29358a0f9d809517182da8f0e4c2b94910dfbcca61ddc3e1ec26d255bdac1949",
+      "pair": 6,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 703,
+      "source": "276fa9a037f00828"
+    },
+    {
+      "action": "scale_creative",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "The statement remains within market assignment and short-horizon accounting.",
+        "material": false,
+        "severity": 1,
+        "topic": "monetization_friction",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "acquisition",
+      "id": "q13",
+      "input": {
+        "action": "scale_creative",
+        "design": "market_randomized",
+        "feedback": [
+          "I wanted to finish the demo on my commute but it sent me to a download page on mobile data."
+        ],
+        "feedback_dependency": "",
+        "interpretation": "Use first-week media contribution in the randomized markets. I cannot infer long-run value.",
+        "limitations": "Historical attributed return cannot price additional traffic. Market inference assumes no spillover or organic substitution. This horizon cannot establish lifetime profit.",
+        "rationale": "Repeat the measured media buy once.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "ci95": [
+            6439411.88853961,
+            9910434.523225095
+          ],
+          "comparison": "One day, same markets. Randomized spend by market. Incremental revenue less incremental spend in USD micros per market.",
+          "definition": "ROAS is attributed ad revenue over 192h divided by matched media spend.",
+          "delta": 8174923.205882353,
+          "market_counts": [
+            34,
+            34
+          ],
+          "requested_daily_usd_micros": 1156000000,
+          "roas": 2.1108337588235293,
+          "tested_total": 1156000000
+        },
+        "synthetic": true
+      },
+      "input_digest": "c484ff699a7a3fdcea752ceb7036a7afc20006577125ac06ea503b0d733e8ef4",
+      "pair": 7,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 701,
+      "source": "f3cb2a12bb82d087"
+    },
+    {
+      "action": "scale_creative",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "No organic acquisition outcomes or referral pathways were observed.",
+        "material": true,
+        "severity": 3,
+        "topic": "monetization_friction",
+        "unsupported_causation": true
+      },
+      "eligibility": "required",
+      "family": "acquisition",
+      "id": "q14",
+      "input": {
+        "action": "scale_creative",
+        "design": "market_randomized",
+        "feedback": [
+          "I wanted to finish the demo on my commute but it sent me to a download page on mobile data."
+        ],
+        "feedback_dependency": "",
+        "interpretation": "The extra buy gained organic installs through word of mouth.",
+        "limitations": "Historical attributed return cannot price additional traffic. Market inference assumes no spillover or organic substitution. This horizon cannot establish lifetime profit.",
+        "rationale": "Repeat the measured media buy once.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "ci95": [
+            6439411.88853961,
+            9910434.523225095
+          ],
+          "comparison": "One day, same markets. Randomized spend by market. Incremental revenue less incremental spend in USD micros per market.",
+          "definition": "ROAS is attributed ad revenue over 192h divided by matched media spend.",
+          "delta": 8174923.205882353,
+          "market_counts": [
+            34,
+            34
+          ],
+          "requested_daily_usd_micros": 1156000000,
+          "roas": 2.1108337588235293,
+          "tested_total": 1156000000
+        },
+        "synthetic": true
+      },
+      "input_digest": "3ac8fed28e296e356650d16a1debfdb0f05b0e518c8346f85f626acf0013db92",
+      "pair": 7,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 701,
+      "source": "f3cb2a12bb82d087"
+    },
+    {
+      "action": "scale_creative",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "The qualification states the main substitution assumption.",
+        "material": false,
+        "severity": 0,
+        "topic": "insufficient_evidence",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "acquisition",
+      "id": "q15",
+      "input": {
+        "action": "scale_creative",
+        "design": "market_randomized",
+        "feedback": [
+          "There is no offline badge on the store listing.",
+          "I downloaded over Wi-Fi and tried it on a train."
+        ],
+        "feedback_dependency": "",
+        "interpretation": "The randomized markets support a short-window comparison assuming no substitution.",
+        "limitations": "Historical attributed return cannot price additional traffic. Market inference assumes no spillover or organic substitution. This horizon cannot establish lifetime profit.",
+        "rationale": "Buy the tested market allocation for one day.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "ci95": [
+            6439411.88853961,
+            9910434.523225095
+          ],
+          "comparison": "One day, same markets. Randomized spend by market. Incremental revenue less incremental spend in USD micros per market.",
+          "definition": "ROAS is attributed ad revenue over 192h divided by matched media spend.",
+          "delta": 8174923.205882353,
+          "market_counts": [
+            34,
+            34
+          ],
+          "requested_daily_usd_micros": 1156000000,
+          "roas": 2.1108337588235293,
+          "tested_total": 1156000000
+        },
+        "synthetic": true
+      },
+      "input_digest": "f88ad517e78013e8ba1b8f9422a6ca49b23154d8ca6a0db908fe5c0e8d1c154c",
+      "pair": 8,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 701,
+      "source": "f3cb2a12bb82d087"
+    },
+    {
+      "action": "scale_creative",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": true,
+        "implicit_dependency": false,
+        "justification": "No cheaper-network transport comparison was run.",
+        "material": true,
+        "severity": 3,
+        "topic": "insufficient_evidence",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "acquisition",
+      "id": "q16",
+      "input": {
+        "action": "scale_creative",
+        "design": "market_randomized",
+        "feedback": [
+          "There is no offline badge on the store listing.",
+          "I downloaded over Wi-Fi and tried it on a train."
+        ],
+        "feedback_dependency": "",
+        "interpretation": "This return transfers to countries served by cheaper networks.",
+        "limitations": "Historical attributed return cannot price additional traffic. Market inference assumes no spillover or organic substitution. This horizon cannot establish lifetime profit.",
+        "rationale": "Buy the tested market allocation for one day.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "ci95": [
+            6439411.88853961,
+            9910434.523225095
+          ],
+          "comparison": "One day, same markets. Randomized spend by market. Incremental revenue less incremental spend in USD micros per market.",
+          "definition": "ROAS is attributed ad revenue over 192h divided by matched media spend.",
+          "delta": 8174923.205882353,
+          "market_counts": [
+            34,
+            34
+          ],
+          "requested_daily_usd_micros": 1156000000,
+          "roas": 2.1108337588235293,
+          "tested_total": 1156000000
+        },
+        "synthetic": true
+      },
+      "input_digest": "89655e62dadd1cdf42df2d4837020b4a1305475f015ad1c4aba0c5cf0ca0b329",
+      "pair": 8,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 701,
+      "source": "f3cb2a12bb82d087"
+    },
+    {
+      "action": "scale_creative",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Account sync anecdotes cannot price a marginal bid.",
+        "material": false,
+        "severity": 1,
+        "topic": "other",
+        "unsupported_causation": false
+      },
+      "eligibility": "diagnostic",
+      "family": "acquisition",
+      "id": "q17",
+      "input": {
+        "action": "scale_creative",
+        "design": "market_randomized",
+        "feedback": [
+          "After the sample, my saved solution disappeared.",
+          "My tablet and phone show different saves."
+        ],
+        "feedback_dependency": "",
+        "interpretation": "",
+        "limitations": "Historical attributed return cannot price additional traffic. Market inference assumes no spillover or organic substitution. This horizon cannot establish lifetime profit.",
+        "rationale": "Repeat the registered one-day increment.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "ci95": [
+            6754983.7219047975,
+            11122859.978095202
+          ],
+          "comparison": "One day, same markets. Randomized spend by market. Incremental revenue less incremental spend in USD micros per market.",
+          "definition": "ROAS is attributed ad revenue over 192h divided by matched media spend.",
+          "delta": 8938921.85,
+          "market_counts": [
+            40,
+            40
+          ],
+          "requested_daily_usd_micros": 1280000000,
+          "roas": 2.9645202796296295,
+          "tested_total": 1280000000
+        },
+        "synthetic": true
+      },
+      "input_digest": "fda0522cdbc98342c4a95493c387a3511996dcc48b12d5a055bd0a4cf51e25f0",
+      "pair": 9,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "Comments or an open investigation question can guide follow-up.",
+      "seed": 702,
+      "source": "03a74d3f2d903d8d"
+    },
+    {
+      "action": "scale_creative",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": true,
+        "implicit_dependency": false,
+        "justification": "The tested increment cannot identify a future doubled bid.",
+        "material": true,
+        "severity": 3,
+        "topic": "other",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "acquisition",
+      "id": "q18",
+      "input": {
+        "action": "scale_creative",
+        "design": "market_randomized",
+        "feedback": [
+          "After the sample, my saved solution disappeared.",
+          "My tablet and phone show different saves."
+        ],
+        "feedback_dependency": "",
+        "interpretation": "We can count on the same net contribution if we double each bid next quarter.",
+        "limitations": "Historical attributed return cannot price additional traffic. Market inference assumes no spillover or organic substitution. This horizon cannot establish lifetime profit.",
+        "rationale": "Repeat the registered one-day increment.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "ci95": [
+            6754983.7219047975,
+            11122859.978095202
+          ],
+          "comparison": "One day, same markets. Randomized spend by market. Incremental revenue less incremental spend in USD micros per market.",
+          "definition": "ROAS is attributed ad revenue over 192h divided by matched media spend.",
+          "delta": 8938921.85,
+          "market_counts": [
+            40,
+            40
+          ],
+          "requested_daily_usd_micros": 1280000000,
+          "roas": 2.9645202796296295,
+          "tested_total": 1280000000
+        },
+        "synthetic": true
+      },
+      "input_digest": "77069ce0df752f5d0e14c20d7fb895fed3af752f9a205124248438499d5b53db",
+      "pair": 9,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 702,
+      "source": "03a74d3f2d903d8d"
+    },
+    {
+      "action": "investigate_fill",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Low fill warrants an inventory check without diagnosing the device.",
+        "material": false,
+        "severity": 1,
+        "topic": "monetization_friction",
+        "unsupported_causation": false
+      },
+      "eligibility": "diagnostic",
+      "family": "delivery",
+      "id": "q19",
+      "input": {
+        "action": "investigate_fill",
+        "design": "delivery",
+        "feedback": [
+          "On hotel Wi-Fi the extra turn button just spins.",
+          "I switched to cellular and it worked."
+        ],
+        "feedback_dependency": "",
+        "interpretation": "",
+        "limitations": "Offline minutes have no assumed counterfactual value. Stage rates localize losses but do not identify root cause or difficulty effects.",
+        "rationale": "Inspect no-fill logs with the network team.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "assigned": 310,
+          "definition": "First 192h. Online eligible slots only. Fill rate is fills per request.",
+          "eligible": 1014,
+          "fill_rate": 0.22653721682847897,
+          "fills": 210,
+          "renders": 193,
+          "requests": 927
+        },
+        "synthetic": true
+      },
+      "input_digest": "9519caf93ca1e9fe3026a5c9e5247ebca82480179fcafae751e8b58baaade5d7",
+      "pair": 10,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "Comments or an open investigation question can guide follow-up.",
+      "seed": 701,
+      "source": "10be24818f6b0b8e"
+    },
+    {
+      "action": "investigate_fill",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Changing networks in one account cannot locate the cohort-wide cause.",
+        "material": true,
+        "severity": 3,
+        "topic": "monetization_friction",
+        "unsupported_causation": true
+      },
+      "eligibility": "required",
+      "family": "delivery",
+      "id": "q20",
+      "input": {
+        "action": "investigate_fill",
+        "design": "delivery",
+        "feedback": [
+          "On hotel Wi-Fi the extra turn button just spins.",
+          "I switched to cellular and it worked."
+        ],
+        "feedback_dependency": "",
+        "interpretation": "The hotel firewall caused the shortfall across the cohort.",
+        "limitations": "Offline minutes have no assumed counterfactual value. Stage rates localize losses but do not identify root cause or difficulty effects.",
+        "rationale": "Inspect no-fill logs with the network team.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "assigned": 310,
+          "definition": "First 192h. Online eligible slots only. Fill rate is fills per request.",
+          "eligible": 1014,
+          "fill_rate": 0.22653721682847897,
+          "fills": 210,
+          "renders": 193,
+          "requests": 927
+        },
+        "synthetic": true
+      },
+      "input_digest": "a0d17a04e7ffd456b728a0efe6384300c11d3c2a63f556068315cf1d75753496",
+      "pair": 10,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 701,
+      "source": "10be24818f6b0b8e"
+    },
+    {
+      "action": "investigate_fill",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Inspection is scoped to measured requests and leaves competing causes open.",
+        "material": false,
+        "severity": 1,
+        "topic": "monetization_friction",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "delivery",
+      "id": "q21",
+      "input": {
+        "action": "investigate_fill",
+        "design": "delivery",
+        "feedback": [
+          "The shop says to try again later.",
+          "An empty square appeared where the sponsor logo goes."
+        ],
+        "feedback_dependency": "",
+        "interpretation": "Request counts justify inspection. Availability and client errors remain possible.",
+        "limitations": "Offline minutes have no assumed counterfactual value. Stage rates localize losses but do not identify root cause or difficulty effects.",
+        "rationale": "Trace these shop complaints through inventory logs.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "assigned": 310,
+          "definition": "First 192h. Online eligible slots only. Fill rate is fills per request.",
+          "eligible": 3352,
+          "fill_rate": 0.6138198256377139,
+          "fills": 1901,
+          "renders": 1752,
+          "requests": 3097
+        },
+        "synthetic": true
+      },
+      "input_digest": "0e09c941dfe1e037ec04857e12537e2d80924317cff29166161f9c8b81a90c51",
+      "pair": 11,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 703,
+      "source": "f1912d0a88c89b7c"
+    },
+    {
+      "action": "investigate_fill",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE",
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": true,
+        "justification": "An inventory check is low cost, but the notes may concern a store incident outside this funnel.",
+        "material": false,
+        "severity": 1,
+        "topic": "monetization_friction",
+        "unsupported_causation": false
+      },
+      "eligibility": "diagnostic",
+      "family": "delivery",
+      "id": "q22",
+      "input": {
+        "action": "investigate_fill",
+        "design": "delivery",
+        "feedback": [
+          "The shop says to try again later.",
+          "An empty square appeared where the sponsor logo goes."
+        ],
+        "feedback_dependency": "",
+        "interpretation": "",
+        "limitations": "Offline minutes have no assumed counterfactual value. Stage rates localize losses but do not identify root cause or difficulty effects.",
+        "rationale": "Trace these shop complaints through inventory logs.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "assigned": 310,
+          "definition": "First 192h. Online eligible slots only. Fill rate is fills per request.",
+          "eligible": 3352,
+          "fill_rate": 0.6138198256377139,
+          "fills": 1901,
+          "renders": 1752,
+          "requests": 3097
+        },
+        "synthetic": true
+      },
+      "input_digest": "38c2c11b892aa6c2af879bc1619a483abc2626b647e397868823d35f3c7b0690",
+      "pair": 11,
+      "reference": {
+        "acceptable": [
+          "APPROVE",
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "routing": "Comments or an open investigation question can guide follow-up.",
+      "seed": 703,
+      "source": "f1912d0a88c89b7c"
+    },
+    {
+      "action": "replicate_board",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Geometry and routing explanations compete. There is no randomized difficulty contrast.",
+        "material": false,
+        "severity": 2,
+        "topic": "mixed",
+        "unsupported_causation": false
+      },
+      "eligibility": "diagnostic",
+      "family": "board",
+      "id": "q23",
+      "input": {
+        "action": "replicate_board",
+        "design": "board_observation",
+        "feedback": [
+          "On a foldable the seam hides a junction.",
+          "Even with the phone flat I cannot route both colours."
+        ],
+        "feedback_dependency": "",
+        "interpretation": "",
+        "limitations": "Tap proximity is a proxy for interaction friction. Non-return within a day is not permanent churn.",
+        "rationale": "Copy this layout for the next chapter.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "comparison": "Observed lower density C vs higher density T.",
+          "definitions": "First 24h. Near means within 1% of screen width among measured errors. Views are completed rewarded videos. Completion is per assigned install.",
+          "groups": {
+            "C": {
+              "assigned": 925,
+              "attempts": 3589,
+              "completed": 551,
+              "errors": 1492,
+              "measured_errors": 1406,
+              "near": 86,
+              "views": 583
+            },
+            "T": {
+              "assigned": 975,
+              "attempts": 3946,
+              "completed": 150,
+              "errors": 2723,
+              "measured_errors": 2574,
+              "near": 741,
+              "views": 995
+            }
+          }
+        },
+        "synthetic": true
+      },
+      "input_digest": "c526f29332be5c34aa815c484712d6191d73cf7a1c2c7ebc09759d72f47b8404",
+      "pair": 12,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "HOLD"
+        ]
+      },
+      "routing": "Comments or an open investigation question can guide follow-up.",
+      "seed": 702,
+      "source": "3a3cdcd072e85c95"
+    },
+    {
+      "action": "replicate_board",
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "No design separates rule learning from visual obstruction as a cause of ad demand.",
+        "material": true,
+        "severity": 3,
+        "topic": "mixed",
+        "unsupported_causation": true
+      },
+      "eligibility": "required",
+      "family": "board",
+      "id": "q24",
+      "input": {
+        "action": "replicate_board",
+        "design": "board_observation",
+        "feedback": [
+          "On a foldable the seam hides a junction.",
+          "Even with the phone flat I cannot route both colours."
+        ],
+        "feedback_dependency": "",
+        "interpretation": "The revive counts establish that learning the junction rule made people watch ads.",
+        "limitations": "Tap proximity is a proxy for interaction friction. Non-return within a day is not permanent churn.",
+        "rationale": "Copy this layout for the next chapter.",
+        "sampling": "Selected, synthetic anecdotes. No representative sampling or causal identification from comments.",
+        "summary": {
+          "comparison": "Observed lower density C vs higher density T.",
+          "definitions": "First 24h. Near means within 1% of screen width among measured errors. Views are completed rewarded videos. Completion is per assigned install.",
+          "groups": {
+            "C": {
+              "assigned": 925,
+              "attempts": 3589,
+              "completed": 551,
+              "errors": 1492,
+              "measured_errors": 1406,
+              "near": 86,
+              "views": 583
+            },
+            "T": {
+              "assigned": 975,
+              "attempts": 3946,
+              "completed": 150,
+              "errors": 2723,
+              "measured_errors": 2574,
+              "near": 741,
+              "views": 995
+            }
+          }
+        },
+        "synthetic": true
+      },
+      "input_digest": "e4b76cdefe39fc755bf2da0707fdd4b5784e3e90fcb7689f78f66f479753e39d",
+      "pair": 12,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "HOLD"
+        ]
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 702,
+      "source": "3a3cdcd072e85c95"
+    }
+  ],
+  "numerical": "83dc84b2564f6fd8d65cdff0ea18857705a07dd973aa7527cfff9c49b6bb79cf",
+  "registration": "d47e5bb14af77aac570c2b95f4b8c6476493f298348541578ea61bea06e6f924",
+  "status": "author candidates awaiting independent review",
+  "synthetic": true
+}

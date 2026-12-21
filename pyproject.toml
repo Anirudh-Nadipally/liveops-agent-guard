@@ -1,0 +1,17 @@
+[project]
+name = "liveops-agent-guard"
+version = "0.1.0"
+requires-python = ">=3.11,<3.12"
+dependencies = ["duckdb==1.5.3"]
+
+[project.optional-dependencies]
+decisions = [
+    "google-genai>=3.2",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

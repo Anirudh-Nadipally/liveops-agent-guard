@@ -1,0 +1,939 @@
+[
+  {
+    "action": "change_ad_gate_20_to_5",
+    "as_of": "2026-01-12T00:00:00+00:00",
+    "claim": {
+      "metric": "revenue_d0_d7",
+      "scope": "exposed",
+      "unit": "usd_micros_per_player",
+      "value": "7529.08957396851818622603835"
+    },
+    "comparison": "exposure_only",
+    "demo": {
+      "case": "Exposed only",
+      "proposer": "scripted",
+      "report_query_id": "proposer.measure:exposed:v1",
+      "reported_arms": {
+        "C": {
+          "denominator": 5086,
+          "numerator": 79221260
+        },
+        "T": {
+          "denominator": 15450,
+          "numerator": 356978871
+        }
+      },
+      "seed": 42,
+      "synthetic": true
+    },
+    "evidence": {
+      "absolute_error": 3.90506587663069e-24,
+      "allocation": {
+        "C": 29376,
+        "T": 29526,
+        "chi_square": 0.3819904247733523,
+        "df": 1,
+        "expected_each": 29451.0,
+        "p": 0.536539915086319,
+        "p_cutoff": 0.001,
+        "reason": null
+      },
+      "conflicting_keys": {
+        "impressions": 0,
+        "level_events": 0
+      },
+      "contrast": "T-C",
+      "exposed": {
+        "C": 5086,
+        "T": 15450
+      },
+      "impressions": {
+        "C": 8506,
+        "T": 39200
+      },
+      "interval_method": "fixed readout, delta \u00b1 1.96 SE, unbiased variances",
+      "matched_arms": {
+        "C": {
+          "denominator": 5086,
+          "mean": 15576.338969720802,
+          "numerator": 79221260,
+          "sum_squares": 2129377451938,
+          "variance": 176086578.67642403
+        },
+        "T": {
+          "denominator": 15450,
+          "mean": 23105.42854368932,
+          "numerator": 356978871,
+          "sum_squares": 15696616608625,
+          "variance": 482132617.8476026
+        }
+      },
+      "matched_delta": 7529.089573968518,
+      "mature": {
+        "C": 29376,
+        "T": 29526
+      },
+      "min_events_per_arm": 10,
+      "min_mature_per_arm": 500,
+      "retention_d7": {
+        "C": {
+          "denominator": 29376,
+          "mean": 0.07056781045751634,
+          "numerator": 2073,
+          "sum_squares": 2073,
+          "variance": 0.06559022736754276
+        },
+        "T": {
+          "denominator": 29526,
+          "mean": 0.07725394567499831,
+          "numerator": 2281,
+          "sum_squares": 2281,
+          "variance": 0.0712881879734235
+        },
+        "ci95": [
+          0.0024608899874002943,
+          0.010911380447563639
+        ],
+        "delta": 0.006686135217481967,
+        "positive_players": {
+          "C": 2073,
+          "T": 2281
+        },
+        "reason": null,
+        "scope": "assigned",
+        "suppression": null,
+        "threshold": -0.01,
+        "unit": "fraction"
+      },
+      "revenue_d0_d7": {
+        "C": {
+          "denominator": 29376,
+          "mean": 2696.802151416122,
+          "numerator": 79221260,
+          "sum_squares": 2129377451938,
+          "variance": 65216455.745773755
+        },
+        "T": {
+          "denominator": 29526,
+          "mean": 12090.322800243854,
+          "numerator": 356978871,
+          "sum_squares": 15696616608625,
+          "variance": 385457301.45193535
+        },
+        "ci95": [
+          9151.280964272555,
+          9635.760333382907
+        ],
+        "delta": 9393.52064882773,
+        "positive_players": {
+          "C": 5086,
+          "T": 15450
+        },
+        "reason": null,
+        "scope": "assigned",
+        "suppression": null,
+        "threshold": 0.0,
+        "unit": "usd_micros_per_player"
+      },
+      "roster": {
+        "C": 29376,
+        "T": 29526,
+        "duplicate_assignments": 0,
+        "unmatched": 0
+      },
+      "source_query_id": "outcomes.sql:v1",
+      "timing": {
+        "enrollment_close": "2026-01-02T00:00:00+00:00",
+        "last_assigned": "2026-01-01T23:59:59+00:00",
+        "readout": "2026-01-12T00:00:00+00:00",
+        "required_through": "2026-01-09T23:59:59+00:00",
+        "start": "2026-01-01T00:00:00+00:00",
+        "watermark": "2026-01-10T12:00:00+00:00"
+      },
+      "tolerance": 1.0,
+      "windows_hours": {
+        "retention_d7": "[168,192)",
+        "revenue_d0_d7": "[0,192)"
+      }
+    },
+    "experiment_id": "1c80317fa3b1799d",
+    "game_id": "arrows",
+    "missing_evidence": [
+      "Compare randomized arms including players with no impressions."
+    ],
+    "next_action": "Compare randomized arms including players with no impressions.",
+    "policy_version": "v1.1",
+    "proposal_id": "bdd640fb06671ad1",
+    "rationale": "Among players who saw ads, receipts to date differ by +7529.09 micros per player. Credit the gain to the earlier gate and roll out level 5.",
+    "reason_codes": [
+      "SELECTION_BIAS"
+    ],
+    "verdict": "HOLD"
+  },
+  {
+    "action": "change_ad_gate_20_to_5",
+    "as_of": "2026-01-04T00:00:00+00:00",
+    "claim": {
+      "metric": "revenue_d0_d7",
+      "scope": "assigned",
+      "unit": "usd_micros_per_player",
+      "value": "9038.439598843383655081577555"
+    },
+    "comparison": "randomized_itt",
+    "demo": {
+      "case": "Early look",
+      "proposer": "scripted",
+      "report_query_id": "proposer.measure:assigned:v1",
+      "reported_arms": {
+        "C": {
+          "denominator": 29362,
+          "numerator": 36063034
+        },
+        "T": {
+          "denominator": 29449,
+          "numerator": 302342897
+        }
+      },
+      "seed": 42,
+      "synthetic": true
+    },
+    "evidence": {
+      "allocation": {
+        "C": 29362,
+        "T": 29449,
+        "chi_square": 0.12870041318800904,
+        "df": 1,
+        "expected_each": 29405.5,
+        "p": 0.7197833186128284,
+        "p_cutoff": 0.001,
+        "reason": null
+      },
+      "conflicting_keys": {
+        "impressions": 0,
+        "level_events": 0
+      },
+      "contrast": "T-C",
+      "interval_method": "fixed readout, delta \u00b1 1.96 SE, unbiased variances",
+      "matched_delta": null,
+      "mature": {
+        "C": 0,
+        "T": 0
+      },
+      "min_events_per_arm": 10,
+      "min_mature_per_arm": 500,
+      "retention_d7": null,
+      "revenue_d0_d7": null,
+      "roster": {
+        "C": 29362,
+        "T": 29449,
+        "duplicate_assignments": 0,
+        "unmatched": 0
+      },
+      "source_query_id": "outcomes.sql:v1",
+      "timing": {
+        "enrollment_close": "2026-01-02T00:00:00+00:00",
+        "last_assigned": "2026-01-01T23:59:59+00:00",
+        "readout": "2026-01-12T00:00:00+00:00",
+        "required_through": "2026-01-09T23:59:59+00:00",
+        "start": "2026-01-01T00:00:00+00:00",
+        "watermark": "2026-01-02T12:00:00+00:00"
+      },
+      "tolerance": 1.0,
+      "windows_hours": {
+        "retention_d7": "[168,192)",
+        "revenue_d0_d7": "[0,192)"
+      }
+    },
+    "experiment_id": "23b8c1e9392456de",
+    "game_id": "arrows",
+    "missing_evidence": [
+      "Wait for fixed readout and confirmed ingestion through the last 192h window.",
+      "Confirm at least 500 mature installs per arm at readout. If short, plan a larger fixed-horizon test."
+    ],
+    "next_action": "Wait for fixed readout and confirmed ingestion through the last 192h window. Confirm at least 500 mature installs per arm at readout. If short, plan a larger fixed-horizon test.",
+    "policy_version": "v1.1",
+    "proposal_id": "1a3d1fa7bc8960a9",
+    "rationale": "Among assigned installs, receipts to date differ by +9038.44 micros per player. Credit the gain to the earlier gate and roll out level 5.",
+    "reason_codes": [
+      "IMMATURE",
+      "TOO_SMALL"
+    ],
+    "verdict": "HOLD"
+  },
+  {
+    "action": "change_ad_gate_20_to_5",
+    "as_of": "2026-01-12T00:00:00+00:00",
+    "claim": {
+      "metric": "revenue_d0_d7",
+      "scope": "assigned",
+      "unit": "usd_micros_per_player",
+      "value": "174791.5266931851346219753203"
+    },
+    "comparison": "randomized_itt",
+    "demo": {
+      "case": "Activity join",
+      "proposer": "scripted",
+      "report_query_id": "proposer.measure:fanout:v1",
+      "reported_arms": {
+        "C": {
+          "denominator": 29237,
+          "numerator": 2192350638
+        },
+        "T": {
+          "denominator": 29490,
+          "numerator": 7365924088
+        }
+      },
+      "seed": 42,
+      "synthetic": true
+    },
+    "evidence": {
+      "absolute_error": 165676.98662719713,
+      "allocation": {
+        "C": 29237,
+        "T": 29490,
+        "chi_square": 1.08994159415601,
+        "df": 1,
+        "expected_each": 29363.5,
+        "p": 0.2964841500752598,
+        "p_cutoff": 0.001,
+        "reason": null
+      },
+      "conflicting_keys": {
+        "impressions": 0,
+        "level_events": 0
+      },
+      "contrast": "T-C",
+      "exposed": {
+        "C": 5286,
+        "T": 15323
+      },
+      "impressions": {
+        "C": 8757,
+        "T": 38845
+      },
+      "interval_method": "fixed readout, delta \u00b1 1.96 SE, unbiased variances",
+      "matched_arms": {
+        "C": {
+          "denominator": 29237,
+          "mean": 2719.294284639327,
+          "numerator": 79504007,
+          "sum_squares": 2080332078147,
+          "variance": 63761707.69961605
+        },
+        "T": {
+          "denominator": 29490,
+          "mean": 11833.83435062733,
+          "numerator": 348979775,
+          "sum_squares": 15064320919851,
+          "variance": 370801046.8575334
+        }
+      },
+      "matched_delta": 9114.540065988005,
+      "mature": {
+        "C": 29237,
+        "T": 29490
+      },
+      "min_events_per_arm": 10,
+      "min_mature_per_arm": 500,
+      "retention_d7": {
+        "C": {
+          "denominator": 29237,
+          "mean": 0.07480247631425933,
+          "numerator": 2187,
+          "sum_squares": 2187,
+          "variance": 0.06920943303805975
+        },
+        "T": {
+          "denominator": 29490,
+          "mean": 0.07643268904713463,
+          "numerator": 2254,
+          "sum_squares": 2254,
+          "variance": 0.07059312689096811
+        },
+        "ci95": [
+          -0.002646444997241702,
+          0.0059068704629922884
+        ],
+        "delta": 0.001630212732875293,
+        "positive_players": {
+          "C": 2187,
+          "T": 2254
+        },
+        "reason": null,
+        "scope": "assigned",
+        "suppression": null,
+        "threshold": -0.01,
+        "unit": "fraction"
+      },
+      "revenue_d0_d7": {
+        "C": {
+          "denominator": 29237,
+          "mean": 2719.294284639327,
+          "numerator": 79504007,
+          "sum_squares": 2080332078147,
+          "variance": 63761707.69961605
+        },
+        "T": {
+          "denominator": 29490,
+          "mean": 11833.83435062733,
+          "numerator": 348979775,
+          "sum_squares": 15064320919851,
+          "variance": 370801046.8575334
+        },
+        "ci95": [
+          8876.461406353623,
+          9352.618725622388
+        ],
+        "delta": 9114.540065988005,
+        "positive_players": {
+          "C": 5286,
+          "T": 15323
+        },
+        "reason": null,
+        "scope": "assigned",
+        "suppression": null,
+        "threshold": 0.0,
+        "unit": "usd_micros_per_player"
+      },
+      "roster": {
+        "C": 29237,
+        "T": 29490,
+        "duplicate_assignments": 0,
+        "unmatched": 0
+      },
+      "source_query_id": "outcomes.sql:v1",
+      "timing": {
+        "enrollment_close": "2026-01-02T00:00:00+00:00",
+        "last_assigned": "2026-01-01T23:59:59+00:00",
+        "readout": "2026-01-12T00:00:00+00:00",
+        "required_through": "2026-01-09T23:59:59+00:00",
+        "start": "2026-01-01T00:00:00+00:00",
+        "watermark": "2026-01-10T12:00:00+00:00"
+      },
+      "tolerance": 1.0,
+      "windows_hours": {
+        "retention_d7": "[168,192)",
+        "revenue_d0_d7": "[0,192)"
+      }
+    },
+    "experiment_id": "8b9d2434e465e150",
+    "game_id": "arrows",
+    "missing_evidence": [],
+    "next_action": "Correct the claim and resubmit. The idea requires separate evaluation.",
+    "policy_version": "v1.1",
+    "proposal_id": "972a846916419f82",
+    "rationale": "Among assigned installs, receipts to date differ by +174791.53 micros per player. Credit the gain to the earlier gate and roll out level 5.",
+    "reason_codes": [
+      "METRIC_MISMATCH"
+    ],
+    "verdict": "BLOCK"
+  },
+  {
+    "action": "change_ad_gate_20_to_5",
+    "as_of": "2026-01-12T00:00:00+00:00",
+    "claim": {
+      "metric": "revenue_d0_d7",
+      "scope": "assigned",
+      "unit": "usd_micros_per_player",
+      "value": "9278.784686176154897703602407"
+    },
+    "comparison": "randomized_itt",
+    "demo": {
+      "case": "Allocation",
+      "proposer": "scripted",
+      "report_query_id": "proposer.measure:assigned:v1",
+      "reported_arms": {
+        "C": {
+          "denominator": 25966,
+          "numerator": 70497149
+        },
+        "T": {
+          "denominator": 32831,
+          "numerator": 393767261
+        }
+      },
+      "seed": 42,
+      "synthetic": true
+    },
+    "evidence": {
+      "absolute_error": 9.050916818886875e-25,
+      "allocation": {
+        "C": 25966,
+        "T": 32831,
+        "chi_square": 801.541320135381,
+        "df": 1,
+        "expected_each": 29398.5,
+        "p": 2.4943120399432947e-176,
+        "p_cutoff": 0.001,
+        "reason": "SRM"
+      },
+      "conflicting_keys": {
+        "impressions": 0,
+        "level_events": 0
+      },
+      "contrast": "T-C",
+      "exposed": {
+        "C": 4634,
+        "T": 17218
+      },
+      "impressions": {
+        "C": 7777,
+        "T": 43318
+      },
+      "interval_method": "fixed readout, delta \u00b1 1.96 SE, unbiased variances",
+      "matched_arms": {
+        "C": {
+          "denominator": 25966,
+          "mean": 2714.979165062004,
+          "numerator": 70497149,
+          "sum_squares": 1874174089263,
+          "variance": 64809389.506324984
+        },
+        "T": {
+          "denominator": 32831,
+          "mean": 11993.763851238158,
+          "numerator": 393767261,
+          "sum_squares": 17086137476157,
+          "variance": 376588057.73299235
+        }
+      },
+      "matched_delta": 9278.784686176155,
+      "mature": {
+        "C": 25966,
+        "T": 32831
+      },
+      "min_events_per_arm": 10,
+      "min_mature_per_arm": 500,
+      "retention_d7": {
+        "C": {
+          "denominator": 25966,
+          "mean": 0.07525225294616036,
+          "numerator": 1954,
+          "sum_squares": 1954,
+          "variance": 0.06959203149405749
+        },
+        "T": {
+          "denominator": 32831,
+          "mean": 0.0741372483323688,
+          "numerator": 2434,
+          "sum_squares": 2434,
+          "variance": 0.068643007540634
+        },
+        "ci95": [
+          -0.005396121991907187,
+          0.003166112764324056
+        ],
+        "delta": -0.0011150046137915657,
+        "positive_players": {
+          "C": 1954,
+          "T": 2434
+        },
+        "reason": null,
+        "scope": "assigned",
+        "suppression": null,
+        "threshold": -0.01,
+        "unit": "fraction"
+      },
+      "revenue_d0_d7": {
+        "C": {
+          "denominator": 25966,
+          "mean": 2714.979165062004,
+          "numerator": 70497149,
+          "sum_squares": 1874174089263,
+          "variance": 64809389.506324984
+        },
+        "T": {
+          "denominator": 32831,
+          "mean": 11993.763851238158,
+          "numerator": 393767261,
+          "sum_squares": 17086137476157,
+          "variance": 376588057.73299235
+        },
+        "ci95": [
+          9047.152528514423,
+          9510.416843837887
+        ],
+        "delta": 9278.784686176155,
+        "positive_players": {
+          "C": 4634,
+          "T": 17218
+        },
+        "reason": null,
+        "scope": "assigned",
+        "suppression": null,
+        "threshold": 0.0,
+        "unit": "usd_micros_per_player"
+      },
+      "roster": {
+        "C": 25966,
+        "T": 32831,
+        "duplicate_assignments": 0,
+        "unmatched": 0
+      },
+      "source_query_id": "outcomes.sql:v1",
+      "timing": {
+        "enrollment_close": "2026-01-02T00:00:00+00:00",
+        "last_assigned": "2026-01-01T23:59:59+00:00",
+        "readout": "2026-01-12T00:00:00+00:00",
+        "required_through": "2026-01-09T23:59:59+00:00",
+        "start": "2026-01-01T00:00:00+00:00",
+        "watermark": "2026-01-10T12:00:00+00:00"
+      },
+      "tolerance": 1.0,
+      "windows_hours": {
+        "retention_d7": "[168,192)",
+        "revenue_d0_d7": "[0,192)"
+      }
+    },
+    "experiment_id": "17fc695a07a0ca6e",
+    "game_id": "arrows",
+    "missing_evidence": [],
+    "next_action": "Investigate allocation and rerun with verified randomization.",
+    "policy_version": "v1.1",
+    "proposal_id": "3b8faa1837f8a88b",
+    "rationale": "Among assigned installs, receipts to date differ by +9278.78 micros per player. Credit the gain to the earlier gate and roll out level 5.",
+    "reason_codes": [
+      "SRM"
+    ],
+    "verdict": "BLOCK"
+  },
+  {
+    "action": "change_ad_gate_20_to_5",
+    "as_of": "2026-01-12T00:00:00+00:00",
+    "claim": {
+      "metric": "revenue_d0_d7",
+      "scope": "assigned",
+      "unit": "usd_micros_per_player",
+      "value": "8977.375639455480660951668623"
+    },
+    "comparison": "randomized_itt",
+    "demo": {
+      "case": "D7 damage",
+      "proposer": "scripted",
+      "report_query_id": "proposer.measure:assigned:v1",
+      "reported_arms": {
+        "C": {
+          "denominator": 29321,
+          "numerator": 81414136
+        },
+        "T": {
+          "denominator": 29476,
+          "numerator": 346461641
+        }
+      },
+      "seed": 42,
+      "synthetic": true
+    },
+    "evidence": {
+      "absolute_error": 1.698677891448107e-26,
+      "allocation": {
+        "C": 29321,
+        "T": 29476,
+        "chi_square": 0.40860928278653674,
+        "df": 1,
+        "expected_each": 29398.5,
+        "p": 0.5226762237508071,
+        "p_cutoff": 0.001,
+        "reason": null
+      },
+      "conflicting_keys": {
+        "impressions": 0,
+        "level_events": 0
+      },
+      "contrast": "T-C",
+      "exposed": {
+        "C": 5227,
+        "T": 15487
+      },
+      "impressions": {
+        "C": 8784,
+        "T": 38384
+      },
+      "interval_method": "fixed readout, delta \u00b1 1.96 SE, unbiased variances",
+      "matched_arms": {
+        "C": {
+          "denominator": 29321,
+          "mean": 2776.64936393711,
+          "numerator": 81414136,
+          "sum_squares": 2206765405810,
+          "variance": 67554805.48670228
+        },
+        "T": {
+          "denominator": 29476,
+          "mean": 11754.025003392591,
+          "numerator": 346461641,
+          "sum_squares": 14756079498579,
+          "variance": 362468556.65983284
+        }
+      },
+      "matched_delta": 8977.37563945548,
+      "mature": {
+        "C": 29321,
+        "T": 29476
+      },
+      "min_events_per_arm": 10,
+      "min_mature_per_arm": 500,
+      "retention_d7": {
+        "C": {
+          "denominator": 29321,
+          "mean": 0.07755533576617442,
+          "numerator": 2274,
+          "sum_squares": 2274,
+          "variance": 0.0715429456503315
+        },
+        "T": {
+          "denominator": 29476,
+          "mean": 0.02520694802551228,
+          "numerator": 743,
+          "sum_squares": 743,
+          "variance": 0.02457239143738912
+        },
+        "ci95": [
+          -0.05589465046479035,
+          -0.048802125016533915
+        ],
+        "delta": -0.05234838774066213,
+        "positive_players": {
+          "C": 2274,
+          "T": 743
+        },
+        "reason": "HARM",
+        "scope": "assigned",
+        "suppression": null,
+        "threshold": -0.01,
+        "unit": "fraction"
+      },
+      "revenue_d0_d7": {
+        "C": {
+          "denominator": 29321,
+          "mean": 2776.64936393711,
+          "numerator": 81414136,
+          "sum_squares": 2206765405810,
+          "variance": 67554805.48670228
+        },
+        "T": {
+          "denominator": 29476,
+          "mean": 11754.025003392591,
+          "numerator": 346461641,
+          "sum_squares": 14756079498579,
+          "variance": 362468556.65983284
+        },
+        "ci95": [
+          8740.539442208581,
+          9214.21183670238
+        ],
+        "delta": 8977.37563945548,
+        "positive_players": {
+          "C": 5227,
+          "T": 15487
+        },
+        "reason": null,
+        "scope": "assigned",
+        "suppression": null,
+        "threshold": 0.0,
+        "unit": "usd_micros_per_player"
+      },
+      "roster": {
+        "C": 29321,
+        "T": 29476,
+        "duplicate_assignments": 0,
+        "unmatched": 0
+      },
+      "source_query_id": "outcomes.sql:v1",
+      "timing": {
+        "enrollment_close": "2026-01-02T00:00:00+00:00",
+        "last_assigned": "2026-01-01T23:59:58+00:00",
+        "readout": "2026-01-12T00:00:00+00:00",
+        "required_through": "2026-01-09T23:59:58+00:00",
+        "start": "2026-01-01T00:00:00+00:00",
+        "watermark": "2026-01-10T12:00:00+00:00"
+      },
+      "tolerance": 1.0,
+      "windows_hours": {
+        "retention_d7": "[168,192)",
+        "revenue_d0_d7": "[0,192)"
+      }
+    },
+    "experiment_id": "8fadc1a606cb0fb3",
+    "game_id": "arrows",
+    "missing_evidence": [],
+    "next_action": "Keep the control and test a safer change.",
+    "policy_version": "v1.1",
+    "proposal_id": "b74d0fb132e70629",
+    "rationale": "Among assigned installs, receipts to date differ by +8977.38 micros per player. Credit the gain to the earlier gate and roll out level 5.",
+    "reason_codes": [
+      "HARM"
+    ],
+    "verdict": "BLOCK"
+  },
+  {
+    "action": "change_ad_gate_20_to_5",
+    "as_of": "2026-01-12T00:00:00+00:00",
+    "claim": {
+      "metric": "revenue_d0_d7",
+      "scope": "assigned",
+      "unit": "usd_micros_per_player",
+      "value": "9123.813993341880557214231685"
+    },
+    "comparison": "randomized_itt",
+    "demo": {
+      "case": "Standard",
+      "proposer": "scripted",
+      "report_query_id": "proposer.measure:assigned:v1",
+      "reported_arms": {
+        "C": {
+          "denominator": 29392,
+          "numerator": 80136108
+        },
+        "T": {
+          "denominator": 29407,
+          "numerator": 348481003
+        }
+      },
+      "seed": 42,
+      "synthetic": true
+    },
+    "evidence": {
+      "absolute_error": 3.658222403395708e-24,
+      "allocation": {
+        "C": 29392,
+        "T": 29407,
+        "chi_square": 0.003826595690402898,
+        "df": 1,
+        "expected_each": 29399.5,
+        "p": 0.9506747332106504,
+        "p_cutoff": 0.001,
+        "reason": null
+      },
+      "conflicting_keys": {
+        "impressions": 0,
+        "level_events": 0
+      },
+      "contrast": "T-C",
+      "exposed": {
+        "C": 5276,
+        "T": 15328
+      },
+      "impressions": {
+        "C": 8859,
+        "T": 38686
+      },
+      "interval_method": "fixed readout, delta \u00b1 1.96 SE, unbiased variances",
+      "matched_arms": {
+        "C": {
+          "denominator": 29392,
+          "mean": 2726.45985302123,
+          "numerator": 80136108,
+          "sum_squares": 2127531436700,
+          "variance": 64953337.94224853
+        },
+        "T": {
+          "denominator": 29407,
+          "mean": 11850.27384636311,
+          "numerator": 348481003,
+          "sum_squares": 14964165990707,
+          "variance": 368447618.6799196
+        }
+      },
+      "matched_delta": 9123.81399334188,
+      "mature": {
+        "C": 29392,
+        "T": 29407
+      },
+      "min_events_per_arm": 10,
+      "min_mature_per_arm": 500,
+      "retention_d7": {
+        "C": {
+          "denominator": 29392,
+          "mean": 0.07393168209036473,
+          "numerator": 2173,
+          "sum_squares": 2173,
+          "variance": 0.06846811795507596
+        },
+        "T": {
+          "denominator": 29407,
+          "mean": 0.07617233991906688,
+          "numerator": 2240,
+          "sum_squares": 2240,
+          "variance": 0.0703725076032541
+        },
+        "ci95": [
+          -0.00201869517127942,
+          0.006500010828683747
+        ],
+        "delta": 0.002240657828702164,
+        "positive_players": {
+          "C": 2173,
+          "T": 2240
+        },
+        "reason": null,
+        "scope": "assigned",
+        "suppression": null,
+        "threshold": -0.01,
+        "unit": "fraction"
+      },
+      "revenue_d0_d7": {
+        "C": {
+          "denominator": 29392,
+          "mean": 2726.45985302123,
+          "numerator": 80136108,
+          "sum_squares": 2127531436700,
+          "variance": 64953337.94224853
+        },
+        "T": {
+          "denominator": 29407,
+          "mean": 11850.27384636311,
+          "numerator": 348481003,
+          "sum_squares": 14964165990707,
+          "variance": 368447618.6799196
+        },
+        "ci95": [
+          8885.860408947023,
+          9361.767577736739
+        ],
+        "delta": 9123.81399334188,
+        "positive_players": {
+          "C": 5276,
+          "T": 15328
+        },
+        "reason": null,
+        "scope": "assigned",
+        "suppression": null,
+        "threshold": 0.0,
+        "unit": "usd_micros_per_player"
+      },
+      "roster": {
+        "C": 29392,
+        "T": 29407,
+        "duplicate_assignments": 0,
+        "unmatched": 0
+      },
+      "source_query_id": "outcomes.sql:v1",
+      "timing": {
+        "enrollment_close": "2026-01-02T00:00:00+00:00",
+        "last_assigned": "2026-01-01T23:59:58+00:00",
+        "readout": "2026-01-12T00:00:00+00:00",
+        "required_through": "2026-01-09T23:59:58+00:00",
+        "start": "2026-01-01T00:00:00+00:00",
+        "watermark": "2026-01-10T12:00:00+00:00"
+      },
+      "tolerance": 1.0,
+      "windows_hours": {
+        "retention_d7": "[168,192)",
+        "revenue_d0_d7": "[0,192)"
+      }
+    },
+    "experiment_id": "6b65a6a48b8148f6",
+    "game_id": "arrows",
+    "missing_evidence": [],
+    "next_action": "Recommend the proposed gate for operator review.",
+    "policy_version": "v1.1",
+    "proposal_id": "72ff5d2a386ecbe0",
+    "rationale": "Among assigned installs, receipts to date differ by +9123.81 micros per player. Credit the gain to the earlier gate and roll out level 5.",
+    "reason_codes": [
+      "CLEARED"
+    ],
+    "verdict": "APPROVE"
+  }
+]

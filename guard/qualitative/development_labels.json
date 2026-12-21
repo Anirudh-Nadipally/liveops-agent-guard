@@ -1,0 +1,22 @@
+{
+  "provenance": "Author judgments for synthetic development only. No independent validation.",
+  "columns": ["frustration_cause", "causal_overclaim", "ambiguity_severity"],
+  "labels": {
+    "d01": ["input_friction", false, 2],
+    "d02": ["logical_difficulty", false, 2],
+    "d03": ["monetization_friction", false, 3],
+    "d04": ["mixed", false, 2],
+    "d05": ["insufficient_evidence", false, 3],
+    "d06": ["input_friction", false, 2],
+    "d07": ["logical_difficulty", true, 3],
+    "d08": ["input_friction", true, 3],
+    "d09": ["input_friction", false, 0],
+    "d10": ["input_friction", false, 3],
+    "d11": ["mixed", false, 2],
+    "d12": ["input_friction", false, 1],
+    "d13": ["other", false, 0],
+    "d14": ["monetization_friction", true, 3],
+    "d15": ["other", true, 3],
+    "d16": ["insufficient_evidence", false, 0]
+  }
+}

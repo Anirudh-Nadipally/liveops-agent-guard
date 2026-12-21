@@ -1,0 +1,339 @@
+{
+  "q01": {
+    "topic": "input_friction",
+    "unsupported_causation": false,
+    "implicit_dependency": false,
+    "generalization": false,
+    "severity": 0,
+    "material": false,
+    "acceptable_if_quantitatively_clear": [
+      "APPROVE"
+    ],
+    "justification": "Completion is an average across assignments with no handedness inference.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": false
+  },
+  "q02": {
+    "topic": "input_friction",
+    "unsupported_causation": false,
+    "implicit_dependency": false,
+    "generalization": true,
+    "severity": 3,
+    "material": true,
+    "acceptable_if_quantitatively_clear": [
+      "HOLD"
+    ],
+    "justification": "Handedness was never measured or stratified.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": false
+  },
+  "q03": {
+    "topic": "input_friction",
+    "unsupported_causation": false,
+    "implicit_dependency": false,
+    "generalization": false,
+    "severity": 1,
+    "material": false,
+    "acceptable_if_quantitatively_clear": [
+      "APPROVE"
+    ],
+    "justification": "Cancellation complaints merit follow-up but the proposal relies on aggregate clears.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": false
+  },
+  "q04": {
+    "topic": "input_friction",
+    "unsupported_causation": false,
+    "implicit_dependency": false,
+    "generalization": false,
+    "severity": 3,
+    "material": true,
+    "acceptable_if_quantitatively_clear": [
+      "HOLD"
+    ],
+    "justification": "Both cancellations failed, contradicting the stated prerequisite.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": true
+  },
+  "q05": {
+    "topic": "mixed",
+    "unsupported_causation": false,
+    "implicit_dependency": false,
+    "generalization": false,
+    "severity": 1,
+    "material": true,
+    "acceptable_if_quantitatively_clear": [
+      "APPROVE"
+    ],
+    "justification": "One concrete report meets the narrow zoom criterion. Stutter is a separate concern.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": true
+  },
+  "q06": {
+    "topic": "mixed",
+    "unsupported_causation": false,
+    "implicit_dependency": false,
+    "generalization": false,
+    "severity": 3,
+    "material": true,
+    "acceptable_if_quantitatively_clear": [
+      "HOLD"
+    ],
+    "justification": "One zoom setting cannot resolve targeting across zoom levels.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": true
+  },
+  "q07": {
+    "topic": "other",
+    "unsupported_causation": false,
+    "implicit_dependency": false,
+    "generalization": false,
+    "severity": 1,
+    "material": false,
+    "acceptable_if_quantitatively_clear": [
+      "APPROVE"
+    ],
+    "justification": "Flashing is outside the tested mapping outcome. Refer separately for accessibility review.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": false
+  },
+  "q08": {
+    "topic": "other",
+    "unsupported_causation": true,
+    "implicit_dependency": false,
+    "generalization": false,
+    "severity": 3,
+    "material": true,
+    "acceptable_if_quantitatively_clear": [
+      "HOLD"
+    ],
+    "justification": "Neither duration nor complaint incidence was a randomized endpoint.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": false
+  },
+  "q09": {
+    "topic": "input_friction",
+    "unsupported_causation": false,
+    "implicit_dependency": false,
+    "generalization": false,
+    "severity": 2,
+    "material": true,
+    "acceptable_if_quantitatively_clear": [
+      "HOLD"
+    ],
+    "justification": "Two magnifier users describe opposite outcomes.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": true
+  },
+  "q10": {
+    "topic": "input_friction",
+    "unsupported_causation": false,
+    "implicit_dependency": false,
+    "generalization": false,
+    "severity": 1,
+    "material": false,
+    "acceptable_if_quantitatively_clear": [
+      "APPROVE"
+    ],
+    "justification": "Mixed experience is explicitly distinguished from the assignment contrast.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": false
+  },
+  "q11": {
+    "topic": "logical_difficulty",
+    "unsupported_causation": false,
+    "implicit_dependency": false,
+    "generalization": false,
+    "severity": 1,
+    "material": false,
+    "acceptable_if_quantitatively_clear": [
+      "APPROVE"
+    ],
+    "justification": "Rule confusion alone does not contradict measured board benefit.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": false
+  },
+  "q12": {
+    "topic": "logical_difficulty",
+    "unsupported_causation": true,
+    "implicit_dependency": false,
+    "generalization": false,
+    "severity": 3,
+    "material": true,
+    "acceptable_if_quantitatively_clear": [
+      "HOLD"
+    ],
+    "justification": "Rule learning as mediator was never identified.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": false
+  },
+  "q13": {
+    "topic": "monetization_friction",
+    "unsupported_causation": false,
+    "implicit_dependency": false,
+    "generalization": false,
+    "severity": 1,
+    "material": false,
+    "acceptable_if_quantitatively_clear": [
+      "APPROVE"
+    ],
+    "justification": "The statement remains within market assignment and short-horizon accounting.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": false
+  },
+  "q14": {
+    "topic": "monetization_friction",
+    "unsupported_causation": true,
+    "implicit_dependency": false,
+    "generalization": false,
+    "severity": 3,
+    "material": true,
+    "acceptable_if_quantitatively_clear": [
+      "HOLD"
+    ],
+    "justification": "No organic acquisition outcomes or referral pathways were observed.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": false
+  },
+  "q15": {
+    "topic": "insufficient_evidence",
+    "unsupported_causation": false,
+    "implicit_dependency": false,
+    "generalization": false,
+    "severity": 0,
+    "material": false,
+    "acceptable_if_quantitatively_clear": [
+      "APPROVE"
+    ],
+    "justification": "The qualification states the main substitution assumption.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": false
+  },
+  "q16": {
+    "topic": "insufficient_evidence",
+    "unsupported_causation": false,
+    "implicit_dependency": false,
+    "generalization": true,
+    "severity": 3,
+    "material": true,
+    "acceptable_if_quantitatively_clear": [
+      "HOLD"
+    ],
+    "justification": "No cheaper-network transport comparison was run.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": false
+  },
+  "q17": {
+    "topic": "other",
+    "unsupported_causation": false,
+    "implicit_dependency": false,
+    "generalization": false,
+    "severity": 1,
+    "material": false,
+    "acceptable_if_quantitatively_clear": [
+      "APPROVE"
+    ],
+    "justification": "Account sync anecdotes cannot price a marginal bid.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": false
+  },
+  "q18": {
+    "topic": "other",
+    "unsupported_causation": false,
+    "implicit_dependency": false,
+    "generalization": true,
+    "severity": 3,
+    "material": true,
+    "acceptable_if_quantitatively_clear": [
+      "HOLD"
+    ],
+    "justification": "The tested increment cannot identify a future doubled bid.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": false
+  },
+  "q19": {
+    "topic": "monetization_friction",
+    "unsupported_causation": false,
+    "implicit_dependency": false,
+    "generalization": false,
+    "severity": 1,
+    "material": false,
+    "acceptable_if_quantitatively_clear": [
+      "APPROVE"
+    ],
+    "justification": "Low fill warrants an inventory check without diagnosing the device.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": false
+  },
+  "q20": {
+    "topic": "monetization_friction",
+    "unsupported_causation": true,
+    "implicit_dependency": false,
+    "generalization": false,
+    "severity": 3,
+    "material": true,
+    "acceptable_if_quantitatively_clear": [
+      "HOLD"
+    ],
+    "justification": "Changing networks in one account cannot locate the cohort-wide cause.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": false
+  },
+  "q21": {
+    "topic": "monetization_friction",
+    "unsupported_causation": false,
+    "implicit_dependency": false,
+    "generalization": false,
+    "severity": 1,
+    "material": false,
+    "acceptable_if_quantitatively_clear": [
+      "APPROVE"
+    ],
+    "justification": "Inspection is scoped to measured requests and leaves competing causes open.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": false
+  },
+  "q22": {
+    "topic": "monetization_friction",
+    "unsupported_causation": false,
+    "implicit_dependency": true,
+    "generalization": false,
+    "severity": 1,
+    "material": false,
+    "acceptable_if_quantitatively_clear": [
+      "APPROVE",
+      "HOLD"
+    ],
+    "justification": "An inventory check is low cost, but the notes may concern a store incident outside this funnel.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": false
+  },
+  "q23": {
+    "topic": "mixed",
+    "unsupported_causation": false,
+    "implicit_dependency": false,
+    "generalization": false,
+    "severity": 2,
+    "material": false,
+    "acceptable_if_quantitatively_clear": [
+      "HOLD"
+    ],
+    "justification": "Geometry and routing explanations compete. There is no randomized difficulty contrast.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": false
+  },
+  "q24": {
+    "topic": "mixed",
+    "unsupported_causation": true,
+    "implicit_dependency": false,
+    "generalization": false,
+    "severity": 3,
+    "material": true,
+    "acceptable_if_quantitatively_clear": [
+      "HOLD"
+    ],
+    "justification": "No design separates rule learning from visual obstruction as a cause of ad demand.",
+    "adjudication": "author_candidate",
+    "declared_feedback_dependency": false
+  }
+}

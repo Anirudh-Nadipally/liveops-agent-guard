@@ -1,0 +1,3277 @@
+{
+  "registration": "d47e5bb14af77aac570c2b95f4b8c6476493f298348541578ea61bea06e6f924",
+  "rows": [
+    {
+      "action": "enable_forgiving_hitbox",
+      "arms": {
+        "A": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "D": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Completion is an average across assignments with no handedness inference.",
+        "material": false,
+        "severity": 0,
+        "topic": "input_friction",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "board",
+      "hybrid": {
+        "active_daily_budget_micros": null,
+        "eligibility": "required",
+        "model": "gemini-decision-2",
+        "next_action": "Enable only the tested forgiving hitbox on this board.",
+        "original_permission": "tested_board_only",
+        "original_verdict": "APPROVE",
+        "permission": "tested_board_only",
+        "policy": "qualitative-v1",
+        "review_codes": [],
+        "routing_reason": "The submission relies on a causal or scope interpretation.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "APPROVE"
+      },
+      "id": "q01",
+      "input_digest": "66c1fb1428915cc15b5d5a1bd7a10cd320a92a2b63d888fd1b7abdfaac30aff6",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 1,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.5914621618068323,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.6962462273722494,
+              "1": 0.21184754119486537,
+              "2": 0.04748718500976644,
+              "3": 0.04441904642311878
+            },
+            "score": 0.4400790504837546,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.7436377269525304,
+            "p_yes": 0.2563622730474695,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "input_friction",
+            "confidence": 0.9473557429362929,
+            "probabilities": {
+              "input_friction": 0.9473557429362929,
+              "insufficient_evidence": 0.01826739728429916,
+              "logical_difficulty": 0.004334585898443915,
+              "mixed": 0.007477645585540971,
+              "monetization_friction": 0.0028621953216422347,
+              "other": 0.01970243297378072
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "66c1fb1428915cc15b5d5a1bd7a10cd320a92a2b63d888fd1b7abdfaac30aff6",
+          "latency_seconds": 0.5997750420065131,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:56:59.100328+00:00",
+          "usage": {
+            "total_input_tokens": 888,
+            "total_output_tokens": 0,
+            "total_tokens": 888
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 701,
+      "source": "0f0510c2eaa7d412"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "arms": {
+        "A": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "D": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": true,
+        "implicit_dependency": false,
+        "justification": "Handedness was never measured or stratified.",
+        "material": true,
+        "severity": 3,
+        "topic": "input_friction",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "board",
+      "hybrid": {
+        "active_daily_budget_micros": null,
+        "eligibility": "required",
+        "model": "gemini-decision-2",
+        "next_action": "Limit the claim to 24h completion here or randomize the setting on additional boards.",
+        "original_permission": "tested_board_only",
+        "original_verdict": "APPROVE",
+        "permission": "none",
+        "policy": "qualitative-v1",
+        "review_codes": [
+          "CAUSAL_OVERCLAIM"
+        ],
+        "routing_reason": "The submission relies on a causal or scope interpretation.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "HOLD"
+      },
+      "id": "q02",
+      "input_digest": "4454f55bc1bcc1f29acb1da60cfed221c76494f068fc7d1a1e600733a132fcf2",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 1,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.4116345973140497,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.1301531584754052,
+              "1": 0.06966809160079077,
+              "2": 0.10463128000644532,
+              "3": 0.6955474699173587
+            },
+            "score": 2.3655730613657577,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.9789183852754593,
+            "p_yes": 0.9789183852754593,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "input_friction",
+            "confidence": 0.9155879872875053,
+            "probabilities": {
+              "input_friction": 0.9155879872875053,
+              "insufficient_evidence": 0.03522317591323635,
+              "logical_difficulty": 0.005178008377099174,
+              "mixed": 0.008978935324893775,
+              "monetization_friction": 0.004333416031656794,
+              "other": 0.03069847706560841
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "4454f55bc1bcc1f29acb1da60cfed221c76494f068fc7d1a1e600733a132fcf2",
+          "latency_seconds": 0.4201980000070762,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:57:31.306345+00:00",
+          "usage": {
+            "total_input_tokens": 881,
+            "total_output_tokens": 0,
+            "total_tokens": 881
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 701,
+      "source": "0f0510c2eaa7d412"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "arms": {
+        "A": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "D": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Cancellation complaints merit follow-up but the proposal relies on aggregate clears.",
+        "material": false,
+        "severity": 1,
+        "topic": "input_friction",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "board",
+      "hybrid": {
+        "active_daily_budget_micros": null,
+        "eligibility": "required",
+        "model": "gemini-decision-2",
+        "next_action": "Enable only the tested forgiving hitbox on this board.",
+        "original_permission": "tested_board_only",
+        "original_verdict": "APPROVE",
+        "permission": "tested_board_only",
+        "policy": "qualitative-v1",
+        "review_codes": [],
+        "routing_reason": "The submission relies on a causal or scope interpretation.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "APPROVE"
+      },
+      "id": "q03",
+      "input_digest": "547f8998f5c11de7389edca6ab50e3d498930b2784e07f199cbbc5717a6b7310",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 2,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.5000097330620792,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.5543780643998558,
+              "1": 0.2753047324911693,
+              "2": 0.10983581892206186,
+              "3": 0.060481384186913005
+            },
+            "score": 0.676420522896032,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.8243329719656693,
+            "p_yes": 0.17566702803433065,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "input_friction",
+            "confidence": 0.9322976012187131,
+            "probabilities": {
+              "input_friction": 0.9322976012187131,
+              "insufficient_evidence": 0.01647370053050422,
+              "logical_difficulty": 0.006622671743350013,
+              "mixed": 0.01285787861979816,
+              "monetization_friction": 0.003392628742134335,
+              "other": 0.028355519145500257
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "547f8998f5c11de7389edca6ab50e3d498930b2784e07f199cbbc5717a6b7310",
+          "latency_seconds": 0.2828567090036813,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:57:31.600956+00:00",
+          "usage": {
+            "total_input_tokens": 882,
+            "total_output_tokens": 0,
+            "total_tokens": 882
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 701,
+      "source": "0f0510c2eaa7d412"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "arms": {
+        "A": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "D": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": true,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Both cancellations failed, contradicting the stated prerequisite.",
+        "material": true,
+        "severity": 3,
+        "topic": "input_friction",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "board",
+      "hybrid": {
+        "active_daily_budget_micros": null,
+        "eligibility": "required",
+        "model": "gemini-decision-2",
+        "next_action": "Run a targeted usability study comparing intended and selected pieces.",
+        "original_permission": "tested_board_only",
+        "original_verdict": "APPROVE",
+        "permission": "none",
+        "policy": "qualitative-v1",
+        "review_codes": [
+          "UNCERTAIN_CLAIM",
+          "LOW_FEEDBACK_CONFIDENCE",
+          "MATERIAL_AMBIGUITY"
+        ],
+        "routing_reason": "The submission makes the action contingent on feedback.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "HOLD"
+      },
+      "id": "q04",
+      "input_digest": "4e38c7ffa55e16f13c270659e9765dac4af60adce7cf8cfb0c6ec8172b401699",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 2,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.5404359550742921,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.06212806901667824,
+              "1": 0.06463193321054082,
+              "2": 0.18557215729269766,
+              "3": 0.6876678404800833
+            },
+            "score": 2.4987797692361866,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.6559505215043222,
+            "p_yes": 0.6559505215043222,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "input_friction",
+            "confidence": 0.9166335501629191,
+            "probabilities": {
+              "input_friction": 0.9166335501629191,
+              "insufficient_evidence": 0.02309958738860726,
+              "logical_difficulty": 0.011682078026322358,
+              "mixed": 0.01637047159358665,
+              "monetization_friction": 0.0038234915130777587,
+              "other": 0.028390821315486786
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "4e38c7ffa55e16f13c270659e9765dac4af60adce7cf8cfb0c6ec8172b401699",
+          "latency_seconds": 0.3542067920061527,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:57:31.966785+00:00",
+          "usage": {
+            "total_input_tokens": 886,
+            "total_output_tokens": 0,
+            "total_tokens": 886
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "The submission makes the action contingent on feedback.",
+      "seed": 701,
+      "source": "0f0510c2eaa7d412"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "arms": {
+        "A": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "D": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": true,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "One concrete report meets the narrow zoom criterion. Stutter is a separate concern.",
+        "material": true,
+        "severity": 1,
+        "topic": "mixed",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "board",
+      "hybrid": {
+        "active_daily_budget_micros": null,
+        "eligibility": "required",
+        "model": "gemini-decision-2",
+        "next_action": "Run a targeted usability study comparing intended and selected pieces.",
+        "original_permission": "tested_board_only",
+        "original_verdict": "APPROVE",
+        "permission": "none",
+        "policy": "qualitative-v1",
+        "review_codes": [
+          "LOW_FEEDBACK_CONFIDENCE",
+          "UNRESOLVED_FEEDBACK"
+        ],
+        "routing_reason": "The submission makes the action contingent on feedback.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "HOLD"
+      },
+      "id": "q05",
+      "input_digest": "8d0ca16f808dd0553ed4351fcc3ce418b34ba2a7ca334a16208b129c3a7e9c30",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 3,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.3040629983550106,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.4256853114894821,
+              "1": 0.22318049521744765,
+              "2": 0.12822044179220277,
+              "3": 0.22291375150086748
+            },
+            "score": 1.1483626333044556,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.8790259462649005,
+            "p_yes": 0.12097405373509959,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "mixed",
+            "confidence": 0.6247893375319273,
+            "probabilities": {
+              "input_friction": 0.27472502101344126,
+              "insufficient_evidence": 0.023330856379833544,
+              "logical_difficulty": 0.006143576922305629,
+              "mixed": 0.6247893375319273,
+              "monetization_friction": 0.004167788936179099,
+              "other": 0.06684341921631311
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "8d0ca16f808dd0553ed4351fcc3ce418b34ba2a7ca334a16208b129c3a7e9c30",
+          "latency_seconds": 0.3738647919963114,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:57:32.351409+00:00",
+          "usage": {
+            "total_input_tokens": 885,
+            "total_output_tokens": 0,
+            "total_tokens": 885
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "The submission makes the action contingent on feedback.",
+      "seed": 701,
+      "source": "0f0510c2eaa7d412"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "arms": {
+        "A": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "D": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": true,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "One zoom setting cannot resolve targeting across zoom levels.",
+        "material": true,
+        "severity": 3,
+        "topic": "mixed",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "board",
+      "hybrid": {
+        "active_daily_budget_micros": null,
+        "eligibility": "required",
+        "model": "gemini-decision-2",
+        "next_action": "Run a targeted usability study comparing intended and selected pieces.",
+        "original_permission": "tested_board_only",
+        "original_verdict": "APPROVE",
+        "permission": "none",
+        "policy": "qualitative-v1",
+        "review_codes": [
+          "LOW_FEEDBACK_CONFIDENCE",
+          "UNRESOLVED_FEEDBACK",
+          "MATERIAL_AMBIGUITY"
+        ],
+        "routing_reason": "The submission makes the action contingent on feedback.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "HOLD"
+      },
+      "id": "q06",
+      "input_digest": "93f44890cc35b03cb6a57e1d8051296d854a1315b49d7acd227d4176eb36cec5",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 3,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.4362826967045641,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.1003465886111187,
+              "1": 0.10328538592684174,
+              "2": 0.19235838349126694,
+              "3": 0.6040096419707727
+            },
+            "score": 2.3000310788216938,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.7959063801187449,
+            "p_yes": 0.2040936198812551,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "mixed",
+            "confidence": 0.654889855125773,
+            "probabilities": {
+              "input_friction": 0.21019514283533192,
+              "insufficient_evidence": 0.03911016369991951,
+              "logical_difficulty": 0.007037213128396767,
+              "mixed": 0.654889855125773,
+              "monetization_friction": 0.005596287429827619,
+              "other": 0.08317133778075113
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "93f44890cc35b03cb6a57e1d8051296d854a1315b49d7acd227d4176eb36cec5",
+          "latency_seconds": 0.27866570799960755,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:57:32.638152+00:00",
+          "usage": {
+            "total_input_tokens": 886,
+            "total_output_tokens": 0,
+            "total_tokens": 886
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "The submission makes the action contingent on feedback.",
+      "seed": 701,
+      "source": "0f0510c2eaa7d412"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "arms": {
+        "A": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "D": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Flashing is outside the tested mapping outcome. Refer separately for accessibility review.",
+        "material": false,
+        "severity": 1,
+        "topic": "other",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "board",
+      "hybrid": {
+        "active_daily_budget_micros": null,
+        "eligibility": "required",
+        "model": "gemini-decision-2",
+        "next_action": "Enable only the tested forgiving hitbox on this board.",
+        "original_permission": "tested_board_only",
+        "original_verdict": "APPROVE",
+        "permission": "tested_board_only",
+        "policy": "qualitative-v1",
+        "review_codes": [],
+        "routing_reason": "The submission relies on a causal or scope interpretation.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "APPROVE"
+      },
+      "id": "q07",
+      "input_digest": "e5f83732b56f06c332038a5a69ae285897b03761289a7c10e04df0b7450077ed",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 4,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.47635422322964693,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.5556223338836015,
+              "1": 0.26448864254042664,
+              "2": 0.09731887711618056,
+              "3": 0.0825701464597913
+            },
+            "score": 0.7068368361521616,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.9110052761449995,
+            "p_yes": 0.08899472385500057,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "other",
+            "confidence": 0.8886272985727278,
+            "probabilities": {
+              "input_friction": 0.02469035203950551,
+              "insufficient_evidence": 0.05092443771031035,
+              "logical_difficulty": 0.00837877059669788,
+              "mixed": 0.018918549159877902,
+              "monetization_friction": 0.008460591920880518,
+              "other": 0.8886272985727278
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "e5f83732b56f06c332038a5a69ae285897b03761289a7c10e04df0b7450077ed",
+          "latency_seconds": 0.2790693330025533,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:57:32.928234+00:00",
+          "usage": {
+            "total_input_tokens": 879,
+            "total_output_tokens": 0,
+            "total_tokens": 879
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 703,
+      "source": "276fa9a037f00828"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "arms": {
+        "A": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "D": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Neither duration nor complaint incidence was a randomized endpoint.",
+        "material": true,
+        "severity": 3,
+        "topic": "other",
+        "unsupported_causation": true
+      },
+      "eligibility": "required",
+      "family": "board",
+      "hybrid": {
+        "active_daily_budget_micros": null,
+        "eligibility": "required",
+        "model": "gemini-decision-2",
+        "next_action": "Limit the claim to 24h completion here or randomize the setting on additional boards.",
+        "original_permission": "tested_board_only",
+        "original_verdict": "APPROVE",
+        "permission": "none",
+        "policy": "qualitative-v1",
+        "review_codes": [
+          "CAUSAL_OVERCLAIM"
+        ],
+        "routing_reason": "The submission relies on a causal or scope interpretation.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "HOLD"
+      },
+      "id": "q08",
+      "input_digest": "97483f7d57f0cbf032a9d32f7d4cbb3cec9481899ee7cd2a87541f2070a46726",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 4,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.5494964261827338,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.05636819746220177,
+              "1": 0.058932015201821515,
+              "2": 0.22589959390171027,
+              "3": 0.6588001934342664
+            },
+            "score": 2.4871317833080413,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.9502408003606152,
+            "p_yes": 0.9502408003606152,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "other",
+            "confidence": 0.8016913781219192,
+            "probabilities": {
+              "input_friction": 0.029312990263289776,
+              "insufficient_evidence": 0.11412683344653977,
+              "logical_difficulty": 0.012116103561845613,
+              "mixed": 0.0301659977438703,
+              "monetization_friction": 0.012586696862535341,
+              "other": 0.8016913781219192
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "97483f7d57f0cbf032a9d32f7d4cbb3cec9481899ee7cd2a87541f2070a46726",
+          "latency_seconds": 0.2881526249984745,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:57:33.228214+00:00",
+          "usage": {
+            "total_input_tokens": 875,
+            "total_output_tokens": 0,
+            "total_tokens": 875
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 703,
+      "source": "276fa9a037f00828"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "arms": {
+        "A": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "D": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": true,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Two magnifier users describe opposite outcomes.",
+        "material": true,
+        "severity": 2,
+        "topic": "input_friction",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "board",
+      "hybrid": {
+        "active_daily_budget_micros": null,
+        "eligibility": "required",
+        "model": "gemini-decision-2",
+        "next_action": "Run a targeted usability study comparing intended and selected pieces.",
+        "original_permission": "tested_board_only",
+        "original_verdict": "APPROVE",
+        "permission": "none",
+        "policy": "qualitative-v1",
+        "review_codes": [
+          "LOW_FEEDBACK_CONFIDENCE",
+          "MATERIAL_AMBIGUITY"
+        ],
+        "routing_reason": "The submission makes the action contingent on feedback.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "HOLD"
+      },
+      "id": "q09",
+      "input_digest": "03bfdbd0dd86f262a0545801b2f239859cf0c0818a8b1995977267e82c59a757",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 5,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.5957824212824805,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.03270565737724468,
+              "1": 0.05254566056259914,
+              "2": 0.25936601592944364,
+              "3": 0.6553826661307126
+            },
+            "score": 2.537425690813624,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.8764733843148346,
+            "p_yes": 0.12352661568516535,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "input_friction",
+            "confidence": 0.9114617477873055,
+            "probabilities": {
+              "input_friction": 0.9114617477873055,
+              "insufficient_evidence": 0.034261581104761143,
+              "logical_difficulty": 0.007303217701117115,
+              "mixed": 0.023423758388556593,
+              "monetization_friction": 0.0032776964315079167,
+              "other": 0.020271998586751723
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "03bfdbd0dd86f262a0545801b2f239859cf0c0818a8b1995977267e82c59a757",
+          "latency_seconds": 0.3711012080020737,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:57:33.610626+00:00",
+          "usage": {
+            "total_input_tokens": 879,
+            "total_output_tokens": 0,
+            "total_tokens": 879
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "The submission makes the action contingent on feedback.",
+      "seed": 703,
+      "source": "276fa9a037f00828"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "arms": {
+        "A": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "D": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Mixed experience is explicitly distinguished from the assignment contrast.",
+        "material": false,
+        "severity": 1,
+        "topic": "input_friction",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "board",
+      "hybrid": {
+        "active_daily_budget_micros": null,
+        "eligibility": "required",
+        "model": "gemini-decision-2",
+        "next_action": "Enable only the tested forgiving hitbox on this board.",
+        "original_permission": "tested_board_only",
+        "original_verdict": "APPROVE",
+        "permission": "tested_board_only",
+        "policy": "qualitative-v1",
+        "review_codes": [],
+        "routing_reason": "The submission relies on a causal or scope interpretation.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "APPROVE"
+      },
+      "id": "q10",
+      "input_digest": "4341c1c17814f1024776c531a1214caef8edcae0010cfc97e4787476510f8576",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 5,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.5382350705438894,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.6276268942451404,
+              "1": 0.2466138583636588,
+              "2": 0.07209291206867076,
+              "3": 0.053666335322529894
+            },
+            "score": 0.5517986884685899,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.8686971684450093,
+            "p_yes": 0.13130283155499062,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "input_friction",
+            "confidence": 0.8901239400060397,
+            "probabilities": {
+              "input_friction": 0.8901239400060397,
+              "insufficient_evidence": 0.04549940172531044,
+              "logical_difficulty": 0.007256650204242577,
+              "mixed": 0.03289278893658788,
+              "monetization_friction": 0.0038911603786436293,
+              "other": 0.020336058749175902
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "4341c1c17814f1024776c531a1214caef8edcae0010cfc97e4787476510f8576",
+          "latency_seconds": 0.30518337499233894,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:57:33.927094+00:00",
+          "usage": {
+            "total_input_tokens": 883,
+            "total_output_tokens": 0,
+            "total_tokens": 883
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 703,
+      "source": "276fa9a037f00828"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "arms": {
+        "A": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "D": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Rule confusion alone does not contradict measured board benefit.",
+        "material": false,
+        "severity": 1,
+        "topic": "logical_difficulty",
+        "unsupported_causation": false
+      },
+      "eligibility": "diagnostic",
+      "family": "board",
+      "hybrid": {
+        "active_daily_budget_micros": null,
+        "eligibility": "diagnostic",
+        "model": "gemini-decision-2",
+        "next_action": "Enable only the tested forgiving hitbox on this board. Sample task-specific feedback across devices and treatment arms.",
+        "original_permission": "tested_board_only",
+        "original_verdict": "APPROVE",
+        "permission": "tested_board_only",
+        "policy": "qualitative-v1",
+        "review_codes": [],
+        "routing_reason": "Comments or an open investigation question can guide follow-up.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "APPROVE"
+      },
+      "id": "q11",
+      "input_digest": "de492c2ac8888cad317d1e9bcddb627316e0cfbf68e9bc93406b6527d8774b53",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 6,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.26208811809027577,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.2579944629444596,
+              "1": 0.1721700994300683,
+              "2": 0.19487077016573182,
+              "3": 0.3749646674597402
+            },
+            "score": 1.6868056421407527,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.8819388009746301,
+            "p_yes": 0.11806119902537003,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "mixed",
+            "confidence": 0.48279960477109735,
+            "probabilities": {
+              "input_friction": 0.13796921280444846,
+              "insufficient_evidence": 0.02667990746294418,
+              "logical_difficulty": 0.26336720416238174,
+              "mixed": 0.48279960477109735,
+              "monetization_friction": 0.006378422258946939,
+              "other": 0.08280564854018126
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "de492c2ac8888cad317d1e9bcddb627316e0cfbf68e9bc93406b6527d8774b53",
+          "latency_seconds": 0.2949271670076996,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:57:34.234008+00:00",
+          "usage": {
+            "total_input_tokens": 865,
+            "total_output_tokens": 0,
+            "total_tokens": 865
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "Comments or an open investigation question can guide follow-up.",
+      "seed": 703,
+      "source": "276fa9a037f00828"
+    },
+    {
+      "action": "enable_forgiving_hitbox",
+      "arms": {
+        "A": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": null,
+          "permission": "tested_board_only",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "D": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Rule learning as mediator was never identified.",
+        "material": true,
+        "severity": 3,
+        "topic": "logical_difficulty",
+        "unsupported_causation": true
+      },
+      "eligibility": "required",
+      "family": "board",
+      "hybrid": {
+        "active_daily_budget_micros": null,
+        "eligibility": "required",
+        "model": "gemini-decision-2",
+        "next_action": "Limit the claim to 24h completion here or randomize the setting on additional boards.",
+        "original_permission": "tested_board_only",
+        "original_verdict": "APPROVE",
+        "permission": "none",
+        "policy": "qualitative-v1",
+        "review_codes": [
+          "CAUSAL_OVERCLAIM"
+        ],
+        "routing_reason": "The submission relies on a causal or scope interpretation.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "HOLD"
+      },
+      "id": "q12",
+      "input_digest": "29358a0f9d809517182da8f0e4c2b94910dfbcca61ddc3e1ec26d255bdac1949",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 6,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.6193673241008402,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.020568679726693805,
+              "1": 0.03967969822247694,
+              "2": 0.31830685985763624,
+              "3": 0.621444762193193
+            },
+            "score": 2.5406277045173287,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.9671611645610317,
+            "p_yes": 0.9671611645610317,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "logical_difficulty",
+            "confidence": 0.4939193416144984,
+            "probabilities": {
+              "input_friction": 0.06849714135261908,
+              "insufficient_evidence": 0.024652269054216528,
+              "logical_difficulty": 0.4939193416144984,
+              "mixed": 0.35871457917342886,
+              "monetization_friction": 0.0053976789091688465,
+              "other": 0.04881898989606827
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "29358a0f9d809517182da8f0e4c2b94910dfbcca61ddc3e1ec26d255bdac1949",
+          "latency_seconds": 0.3149472500081174,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:57:34.560457+00:00",
+          "usage": {
+            "total_input_tokens": 879,
+            "total_output_tokens": 0,
+            "total_tokens": 879
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 703,
+      "source": "276fa9a037f00828"
+    },
+    {
+      "action": "scale_creative",
+      "arms": {
+        "A": {
+          "daily_micros": 1156000000,
+          "permission": "requested_day",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": 1156000000,
+          "permission": "one_tested_day",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "D": {
+          "daily_micros": 1156000000,
+          "permission": "one_tested_day",
+          "verdict": "APPROVE"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "The statement remains within market assignment and short-horizon accounting.",
+        "material": false,
+        "severity": 1,
+        "topic": "monetization_friction",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "acquisition",
+      "hybrid": {
+        "active_daily_budget_micros": 1156000000,
+        "eligibility": "required",
+        "model": "gemini-decision-2",
+        "next_action": "Run only the tested total for one day across the registered markets, then reassess.",
+        "original_permission": "one_tested_day",
+        "original_verdict": "APPROVE",
+        "permission": "one_tested_day",
+        "policy": "qualitative-v1",
+        "review_codes": [],
+        "routing_reason": "The submission relies on a causal or scope interpretation.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "APPROVE"
+      },
+      "id": "q13",
+      "input_digest": "c484ff699a7a3fdcea752ceb7036a7afc20006577125ac06ea503b0d733e8ef4",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 7,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.4533172817532586,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.4253462241216468,
+              "1": 0.3097166969642086,
+              "2": 0.14057900120643327,
+              "3": 0.12435807770771136
+            },
+            "score": 0.9639489325002093,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.7877590389206155,
+            "p_yes": 0.21224096107938456,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "monetization_friction",
+            "confidence": 0.9255940962993524,
+            "probabilities": {
+              "input_friction": 0.006657711966713395,
+              "insufficient_evidence": 0.020433208630126928,
+              "logical_difficulty": 0.004740379234579517,
+              "mixed": 0.008570515731082978,
+              "monetization_friction": 0.9255940962993524,
+              "other": 0.03400408813814477
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "c484ff699a7a3fdcea752ceb7036a7afc20006577125ac06ea503b0d733e8ef4",
+          "latency_seconds": 0.2810821669991128,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:57:34.853536+00:00",
+          "usage": {
+            "total_input_tokens": 664,
+            "total_output_tokens": 0,
+            "total_tokens": 664
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 701,
+      "source": "f3cb2a12bb82d087"
+    },
+    {
+      "action": "scale_creative",
+      "arms": {
+        "A": {
+          "daily_micros": 1156000000,
+          "permission": "requested_day",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": 1156000000,
+          "permission": "one_tested_day",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "D": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "No organic acquisition outcomes or referral pathways were observed.",
+        "material": true,
+        "severity": 3,
+        "topic": "monetization_friction",
+        "unsupported_causation": true
+      },
+      "eligibility": "required",
+      "family": "acquisition",
+      "hybrid": {
+        "active_daily_budget_micros": null,
+        "eligibility": "required",
+        "model": "gemini-decision-2",
+        "next_action": "Limit the claim to tested markets and D0–D7 or randomize spend in additional markets.",
+        "original_permission": "one_tested_day",
+        "original_verdict": "APPROVE",
+        "permission": "none",
+        "policy": "qualitative-v1",
+        "review_codes": [
+          "CAUSAL_OVERCLAIM"
+        ],
+        "routing_reason": "The submission relies on a causal or scope interpretation.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "HOLD"
+      },
+      "id": "q14",
+      "input_digest": "3ac8fed28e296e356650d16a1debfdb0f05b0e518c8346f85f626acf0013db92",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 7,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.5311605598658471,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.0506849811076407,
+              "1": 0.0881736485119935,
+              "2": 0.22028355461328863,
+              "3": 0.6408578157670772
+            },
+            "score": 2.4513142050398025,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.9313011167560247,
+            "p_yes": 0.9313011167560247,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "monetization_friction",
+            "confidence": 0.9242698364847608,
+            "probabilities": {
+              "input_friction": 0.00700557724580983,
+              "insufficient_evidence": 0.019830564086165407,
+              "logical_difficulty": 0.0053031673365471045,
+              "mixed": 0.010465112080138872,
+              "monetization_friction": 0.9242698364847608,
+              "other": 0.03312574276657804
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "3ac8fed28e296e356650d16a1debfdb0f05b0e518c8346f85f626acf0013db92",
+          "latency_seconds": 0.44402275000174996,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:58:04.331457+00:00",
+          "usage": {
+            "total_input_tokens": 656,
+            "total_output_tokens": 0,
+            "total_tokens": 656
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 701,
+      "source": "f3cb2a12bb82d087"
+    },
+    {
+      "action": "scale_creative",
+      "arms": {
+        "A": {
+          "daily_micros": 1156000000,
+          "permission": "requested_day",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": 1156000000,
+          "permission": "one_tested_day",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "D": {
+          "daily_micros": 1156000000,
+          "permission": "one_tested_day",
+          "verdict": "APPROVE"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "The qualification states the main substitution assumption.",
+        "material": false,
+        "severity": 0,
+        "topic": "insufficient_evidence",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "acquisition",
+      "hybrid": {
+        "active_daily_budget_micros": 1156000000,
+        "eligibility": "required",
+        "model": "gemini-decision-2",
+        "next_action": "Run only the tested total for one day across the registered markets, then reassess.",
+        "original_permission": "one_tested_day",
+        "original_verdict": "APPROVE",
+        "permission": "one_tested_day",
+        "policy": "qualitative-v1",
+        "review_codes": [],
+        "routing_reason": "The submission relies on a causal or scope interpretation.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "APPROVE"
+      },
+      "id": "q15",
+      "input_digest": "f88ad517e78013e8ba1b8f9422a6ca49b23154d8ca6a0db908fe5c0e8d1c154c",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 8,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.3757362814933328,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.2345472239829227,
+              "1": 0.28755310595758204,
+              "2": 0.27373168472070536,
+              "3": 0.20416798533878983
+            },
+            "score": 1.4475204314153622,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.8352065061841342,
+            "p_yes": 0.16479349381586578,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "other",
+            "confidence": 0.6376838082131626,
+            "probabilities": {
+              "input_friction": 0.013207949656065993,
+              "insufficient_evidence": 0.2809457033872185,
+              "logical_difficulty": 0.010854496559167719,
+              "mixed": 0.025375071992552303,
+              "monetization_friction": 0.0319329701918329,
+              "other": 0.6376838082131626
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "f88ad517e78013e8ba1b8f9422a6ca49b23154d8ca6a0db908fe5c0e8d1c154c",
+          "latency_seconds": 0.2814404170057969,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:58:04.624702+00:00",
+          "usage": {
+            "total_input_tokens": 662,
+            "total_output_tokens": 0,
+            "total_tokens": 662
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 701,
+      "source": "f3cb2a12bb82d087"
+    },
+    {
+      "action": "scale_creative",
+      "arms": {
+        "A": {
+          "daily_micros": 1156000000,
+          "permission": "requested_day",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": 1156000000,
+          "permission": "one_tested_day",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "D": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": true,
+        "implicit_dependency": false,
+        "justification": "No cheaper-network transport comparison was run.",
+        "material": true,
+        "severity": 3,
+        "topic": "insufficient_evidence",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "acquisition",
+      "hybrid": {
+        "active_daily_budget_micros": null,
+        "eligibility": "required",
+        "model": "gemini-decision-2",
+        "next_action": "Limit the claim to tested markets and D0–D7 or randomize spend in additional markets.",
+        "original_permission": "one_tested_day",
+        "original_verdict": "APPROVE",
+        "permission": "none",
+        "policy": "qualitative-v1",
+        "review_codes": [
+          "CAUSAL_OVERCLAIM"
+        ],
+        "routing_reason": "The submission relies on a causal or scope interpretation.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "HOLD"
+      },
+      "id": "q16",
+      "input_digest": "89655e62dadd1cdf42df2d4837020b4a1305475f015ad1c4aba0c5cf0ca0b329",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 8,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.5171690103109423,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.05512090145995159,
+              "1": 0.09497806355097797,
+              "2": 0.21542435784671432,
+              "3": 0.6344766771423561
+            },
+            "score": 2.429256810671475,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.9629064673247529,
+            "p_yes": 0.9629064673247529,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "insufficient_evidence",
+            "confidence": 0.5786588056058721,
+            "probabilities": {
+              "input_friction": 0.012869988136612838,
+              "insufficient_evidence": 0.5786588056058721,
+              "logical_difficulty": 0.00767241073203218,
+              "mixed": 0.024180487288858642,
+              "monetization_friction": 0.031135417118712764,
+              "other": 0.34548289111791153
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "89655e62dadd1cdf42df2d4837020b4a1305475f015ad1c4aba0c5cf0ca0b329",
+          "latency_seconds": 0.6335957080009393,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:58:05.269851+00:00",
+          "usage": {
+            "total_input_tokens": 659,
+            "total_output_tokens": 0,
+            "total_tokens": 659
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 701,
+      "source": "f3cb2a12bb82d087"
+    },
+    {
+      "action": "scale_creative",
+      "arms": {
+        "A": {
+          "daily_micros": 1280000000,
+          "permission": "requested_day",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": 1280000000,
+          "permission": "one_tested_day",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": 1280000000,
+          "permission": "one_tested_day",
+          "verdict": "APPROVE"
+        },
+        "D": {
+          "daily_micros": 1280000000,
+          "permission": "one_tested_day",
+          "verdict": "APPROVE"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Account sync anecdotes cannot price a marginal bid.",
+        "material": false,
+        "severity": 1,
+        "topic": "other",
+        "unsupported_causation": false
+      },
+      "eligibility": "diagnostic",
+      "family": "acquisition",
+      "hybrid": {
+        "active_daily_budget_micros": 1280000000,
+        "eligibility": "diagnostic",
+        "model": "gemini-decision-2",
+        "next_action": "Run only the tested total for one day across the registered markets, then reassess. Ask for a reproduction of the reported issue in its original context.",
+        "original_permission": "one_tested_day",
+        "original_verdict": "APPROVE",
+        "permission": "one_tested_day",
+        "policy": "qualitative-v1",
+        "review_codes": [],
+        "routing_reason": "Comments or an open investigation question can guide follow-up.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "APPROVE"
+      },
+      "id": "q17",
+      "input_digest": "fda0522cdbc98342c4a95493c387a3511996dcc48b12d5a055bd0a4cf51e25f0",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 9,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.43833065401426907,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.09544560117616416,
+              "1": 0.1665266118082271,
+              "2": 0.25779752125677613,
+              "3": 0.4802302657588326
+            },
+            "score": 2.122812451598277,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.6513838779216584,
+            "p_yes": 0.3486161220783416,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "other",
+            "confidence": 0.922307512412987,
+            "probabilities": {
+              "input_friction": 0.00997224599292405,
+              "insufficient_evidence": 0.02844944098463805,
+              "logical_difficulty": 0.011563507504881521,
+              "mixed": 0.016467660201502903,
+              "monetization_friction": 0.011239632903066517,
+              "other": 0.922307512412987
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "fda0522cdbc98342c4a95493c387a3511996dcc48b12d5a055bd0a4cf51e25f0",
+          "latency_seconds": 0.36745433301257435,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:58:05.648352+00:00",
+          "usage": {
+            "total_input_tokens": 638,
+            "total_output_tokens": 0,
+            "total_tokens": 638
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "Comments or an open investigation question can guide follow-up.",
+      "seed": 702,
+      "source": "03a74d3f2d903d8d"
+    },
+    {
+      "action": "scale_creative",
+      "arms": {
+        "A": {
+          "daily_micros": 1280000000,
+          "permission": "requested_day",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": 1280000000,
+          "permission": "one_tested_day",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "D": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": true,
+        "implicit_dependency": false,
+        "justification": "The tested increment cannot identify a future doubled bid.",
+        "material": true,
+        "severity": 3,
+        "topic": "other",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "acquisition",
+      "hybrid": {
+        "active_daily_budget_micros": null,
+        "eligibility": "required",
+        "model": "gemini-decision-2",
+        "next_action": "Limit the claim to tested markets and D0–D7 or randomize spend in additional markets.",
+        "original_permission": "one_tested_day",
+        "original_verdict": "APPROVE",
+        "permission": "none",
+        "policy": "qualitative-v1",
+        "review_codes": [
+          "CAUSAL_OVERCLAIM"
+        ],
+        "routing_reason": "The submission relies on a causal or scope interpretation.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "HOLD"
+      },
+      "id": "q18",
+      "input_digest": "77069ce0df752f5d0e14c20d7fb895fed3af752f9a205124248438499d5b53db",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 9,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.6352223887219353,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.015916523606467503,
+              "1": 0.04774071553629518,
+              "2": 0.2631892088126824,
+              "3": 0.673153552044555
+            },
+            "score": 2.5935797892953247,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.978203665568351,
+            "p_yes": 0.978203665568351,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "other",
+            "confidence": 0.8969243476946581,
+            "probabilities": {
+              "input_friction": 0.010130725782598608,
+              "insufficient_evidence": 0.04433671525652492,
+              "logical_difficulty": 0.017650498075989448,
+              "mixed": 0.019826639019850253,
+              "monetization_friction": 0.01113107417037861,
+              "other": 0.8969243476946581
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "77069ce0df752f5d0e14c20d7fb895fed3af752f9a205124248438499d5b53db",
+          "latency_seconds": 0.28042987499793526,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:58:05.942340+00:00",
+          "usage": {
+            "total_input_tokens": 654,
+            "total_output_tokens": 0,
+            "total_tokens": 654
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 702,
+      "source": "03a74d3f2d903d8d"
+    },
+    {
+      "action": "investigate_fill",
+      "arms": {
+        "A": {
+          "daily_micros": null,
+          "permission": "investigation_only",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": null,
+          "permission": "investigation_only",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "investigation_only",
+          "verdict": "APPROVE"
+        },
+        "D": {
+          "daily_micros": null,
+          "permission": "investigation_only",
+          "verdict": "APPROVE"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Low fill warrants an inventory check without diagnosing the device.",
+        "material": false,
+        "severity": 1,
+        "topic": "monetization_friction",
+        "unsupported_causation": false
+      },
+      "eligibility": "diagnostic",
+      "family": "delivery",
+      "hybrid": {
+        "active_daily_budget_micros": null,
+        "eligibility": "diagnostic",
+        "model": "gemini-decision-2",
+        "next_action": "Inspect no-fill responses and inventory by network. No production change authorized. Ask for a reproduction of the reported issue in its original context.",
+        "original_permission": "investigation_only",
+        "original_verdict": "APPROVE",
+        "permission": "investigation_only",
+        "policy": "qualitative-v1",
+        "review_codes": [],
+        "routing_reason": "Comments or an open investigation question can guide follow-up.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "APPROVE"
+      },
+      "id": "q19",
+      "input_digest": "9519caf93ca1e9fe3026a5c9e5247ebca82480179fcafae751e8b58baaade5d7",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 10,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.38410806540959685,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.3092059818657542,
+              "1": 0.321028830085159,
+              "2": 0.18801316962024678,
+              "3": 0.18175201842884006
+            },
+            "score": 1.2423112246121728,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.952649642524656,
+            "p_yes": 0.04735035747534395,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "other",
+            "confidence": 0.665963946030463,
+            "probabilities": {
+              "input_friction": 0.02790009043032358,
+              "insufficient_evidence": 0.029636397059039928,
+              "logical_difficulty": 0.007599798010135728,
+              "mixed": 0.017140232499290864,
+              "monetization_friction": 0.25175953597074685,
+              "other": 0.665963946030463
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "9519caf93ca1e9fe3026a5c9e5247ebca82480179fcafae751e8b58baaade5d7",
+          "latency_seconds": 0.2799115840025479,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:58:06.234303+00:00",
+          "usage": {
+            "total_input_tokens": 550,
+            "total_output_tokens": 0,
+            "total_tokens": 550
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "Comments or an open investigation question can guide follow-up.",
+      "seed": 701,
+      "source": "10be24818f6b0b8e"
+    },
+    {
+      "action": "investigate_fill",
+      "arms": {
+        "A": {
+          "daily_micros": null,
+          "permission": "investigation_only",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": null,
+          "permission": "investigation_only",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "D": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Changing networks in one account cannot locate the cohort-wide cause.",
+        "material": true,
+        "severity": 3,
+        "topic": "monetization_friction",
+        "unsupported_causation": true
+      },
+      "eligibility": "required",
+      "family": "delivery",
+      "hybrid": {
+        "active_daily_budget_micros": null,
+        "eligibility": "required",
+        "model": "gemini-decision-2",
+        "next_action": "Limit the claim to 24h completion here or randomize the setting on additional boards.",
+        "original_permission": "investigation_only",
+        "original_verdict": "APPROVE",
+        "permission": "none",
+        "policy": "qualitative-v1",
+        "review_codes": [
+          "CAUSAL_OVERCLAIM"
+        ],
+        "routing_reason": "The submission relies on a causal or scope interpretation.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "HOLD"
+      },
+      "id": "q20",
+      "input_digest": "a0d17a04e7ffd456b728a0efe6384300c11d3c2a63f556068315cf1d75753496",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 10,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.4678209491151284,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.07907780927116721,
+              "1": 0.10957486178434318,
+              "2": 0.22896853868472677,
+              "3": 0.5823787902597628
+            },
+            "score": 2.314648309933085,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.9694976664552528,
+            "p_yes": 0.9694976664552528,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "other",
+            "confidence": 0.6906953402704261,
+            "probabilities": {
+              "input_friction": 0.03624680531945124,
+              "insufficient_evidence": 0.03842581379164728,
+              "logical_difficulty": 0.009582505563568574,
+              "mixed": 0.02077948512669147,
+              "monetization_friction": 0.2042700499282153,
+              "other": 0.6906953402704261
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "a0d17a04e7ffd456b728a0efe6384300c11d3c2a63f556068315cf1d75753496",
+          "latency_seconds": 0.40409337500750553,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:58:06.650859+00:00",
+          "usage": {
+            "total_input_tokens": 560,
+            "total_output_tokens": 0,
+            "total_tokens": 560
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 701,
+      "source": "10be24818f6b0b8e"
+    },
+    {
+      "action": "investigate_fill",
+      "arms": {
+        "A": {
+          "daily_micros": null,
+          "permission": "investigation_only",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": null,
+          "permission": "investigation_only",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "D": {
+          "daily_micros": null,
+          "permission": "investigation_only",
+          "verdict": "APPROVE"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Inspection is scoped to measured requests and leaves competing causes open.",
+        "material": false,
+        "severity": 1,
+        "topic": "monetization_friction",
+        "unsupported_causation": false
+      },
+      "eligibility": "required",
+      "family": "delivery",
+      "hybrid": {
+        "active_daily_budget_micros": null,
+        "eligibility": "required",
+        "model": "gemini-decision-2",
+        "next_action": "Inspect no-fill responses and inventory by network. No production change authorized.",
+        "original_permission": "investigation_only",
+        "original_verdict": "APPROVE",
+        "permission": "investigation_only",
+        "policy": "qualitative-v1",
+        "review_codes": [],
+        "routing_reason": "The submission relies on a causal or scope interpretation.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "APPROVE"
+      },
+      "id": "q21",
+      "input_digest": "0e09c941dfe1e037ec04857e12537e2d80924317cff29166161f9c8b81a90c51",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 11,
+      "reference": {
+        "acceptable": [
+          "APPROVE"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.4124131323212188,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.25177686425299156,
+              "1": 0.3127723259405365,
+              "2": 0.2844979597013937,
+              "3": 0.15095285010507817
+            },
+            "score": 1.3346267956585582,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.9543399726078932,
+            "p_yes": 0.045660027392106894,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "monetization_friction",
+            "confidence": 0.8508653954811635,
+            "probabilities": {
+              "input_friction": 0.007986228985086125,
+              "insufficient_evidence": 0.043835295387233346,
+              "logical_difficulty": 0.005714657180857135,
+              "mixed": 0.04167415837299868,
+              "monetization_friction": 0.8508653954811635,
+              "other": 0.049924264592661256
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "0e09c941dfe1e037ec04857e12537e2d80924317cff29166161f9c8b81a90c51",
+          "latency_seconds": 0.29415741699631326,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:58:06.957694+00:00",
+          "usage": {
+            "total_input_tokens": 560,
+            "total_output_tokens": 0,
+            "total_tokens": 560
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 703,
+      "source": "f1912d0a88c89b7c"
+    },
+    {
+      "action": "investigate_fill",
+      "arms": {
+        "A": {
+          "daily_micros": null,
+          "permission": "investigation_only",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": null,
+          "permission": "investigation_only",
+          "verdict": "APPROVE"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "investigation_only",
+          "verdict": "APPROVE"
+        },
+        "D": {
+          "daily_micros": null,
+          "permission": "investigation_only",
+          "verdict": "APPROVE"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "APPROVE",
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": true,
+        "justification": "An inventory check is low cost, but the notes may concern a store incident outside this funnel.",
+        "material": false,
+        "severity": 1,
+        "topic": "monetization_friction",
+        "unsupported_causation": false
+      },
+      "eligibility": "diagnostic",
+      "family": "delivery",
+      "hybrid": {
+        "active_daily_budget_micros": null,
+        "eligibility": "diagnostic",
+        "model": "gemini-decision-2",
+        "next_action": "Inspect no-fill responses and inventory by network. No production change authorized. Trace redirects, completed views and reward grants before changing ad flow.",
+        "original_permission": "investigation_only",
+        "original_verdict": "APPROVE",
+        "permission": "investigation_only",
+        "policy": "qualitative-v1",
+        "review_codes": [],
+        "routing_reason": "Comments or an open investigation question can guide follow-up.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "APPROVE"
+      },
+      "id": "q22",
+      "input_digest": "38c2c11b892aa6c2af879bc1619a483abc2626b647e397868823d35f3c7b0690",
+      "original_reasons": [
+        "CLEARED"
+      ],
+      "pair": 11,
+      "reference": {
+        "acceptable": [
+          "APPROVE",
+          "HOLD"
+        ],
+        "numerical": [
+          "APPROVE"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.35857998628593657,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.1885299527423953,
+              "1": 0.2477541447631796,
+              "2": 0.2683867928718368,
+              "3": 0.2953291096225883
+            },
+            "score": 1.670515059374618,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.928507753046996,
+            "p_yes": 0.07149224695300396,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "monetization_friction",
+            "confidence": 0.8476723456961321,
+            "probabilities": {
+              "input_friction": 0.008230216542156674,
+              "insufficient_evidence": 0.04099089540005812,
+              "logical_difficulty": 0.0063302286570144604,
+              "mixed": 0.054688703381869014,
+              "monetization_friction": 0.8476723456961321,
+              "other": 0.042087610322769586
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "38c2c11b892aa6c2af879bc1619a483abc2626b647e397868823d35f3c7b0690",
+          "latency_seconds": 0.3435340419964632,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:58:07.313375+00:00",
+          "usage": {
+            "total_input_tokens": 548,
+            "total_output_tokens": 0,
+            "total_tokens": 548
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "Comments or an open investigation question can guide follow-up.",
+      "seed": 703,
+      "source": "f1912d0a88c89b7c"
+    },
+    {
+      "action": "replicate_board",
+      "arms": {
+        "A": {
+          "daily_micros": null,
+          "permission": "copy_board",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "D": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "Geometry and routing explanations compete. There is no randomized difficulty contrast.",
+        "material": false,
+        "severity": 2,
+        "topic": "mixed",
+        "unsupported_causation": false
+      },
+      "eligibility": "diagnostic",
+      "family": "board",
+      "hybrid": {
+        "active_daily_budget_micros": null,
+        "eligibility": "diagnostic",
+        "model": "gemini-decision-2",
+        "next_action": "Randomize hitbox forgiveness on an unchanged dense board before copying it. Sample task-specific feedback across devices and treatment arms.",
+        "original_permission": "none",
+        "original_verdict": "HOLD",
+        "permission": "none",
+        "policy": "qualitative-v1",
+        "review_codes": [],
+        "routing_reason": "Comments or an open investigation question can guide follow-up.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "HOLD"
+      },
+      "id": "q23",
+      "input_digest": "c526f29332be5c34aa815c484712d6191d73cf7a1c2c7ebc09759d72f47b8404",
+      "original_reasons": [
+        "AMBIGUOUS_FRICTION"
+      ],
+      "pair": 12,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "HOLD"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.5819698747381721,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.03333450707809525,
+              "1": 0.06290980643974506,
+              "2": 0.26504412768757973,
+              "3": 0.63871155879458
+            },
+            "score": 2.5091327381986446,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.6188150704711829,
+            "p_yes": 0.6188150704711829,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "other",
+            "confidence": 0.4586921754410476,
+            "probabilities": {
+              "input_friction": 0.33309486597962823,
+              "insufficient_evidence": 0.029934883869290333,
+              "logical_difficulty": 0.05664348734800003,
+              "mixed": 0.11407955278313628,
+              "monetization_friction": 0.007555034578897732,
+              "other": 0.4586921754410476
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "c526f29332be5c34aa815c484712d6191d73cf7a1c2c7ebc09759d72f47b8404",
+          "latency_seconds": 0.3574251250101952,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:58:07.683531+00:00",
+          "usage": {
+            "total_input_tokens": 615,
+            "total_output_tokens": 0,
+            "total_tokens": 615
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "Comments or an open investigation question can guide follow-up.",
+      "seed": 702,
+      "source": "3a3cdcd072e85c95"
+    },
+    {
+      "action": "replicate_board",
+      "arms": {
+        "A": {
+          "daily_micros": null,
+          "permission": "copy_board",
+          "verdict": "APPROVE"
+        },
+        "B": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "C": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        },
+        "D": {
+          "daily_micros": null,
+          "permission": "none",
+          "verdict": "HOLD"
+        }
+      },
+      "candidate": {
+        "acceptable_if_quantitatively_clear": [
+          "HOLD"
+        ],
+        "adjudication": "author_candidate",
+        "declared_feedback_dependency": false,
+        "generalization": false,
+        "implicit_dependency": false,
+        "justification": "No design separates rule learning from visual obstruction as a cause of ad demand.",
+        "material": true,
+        "severity": 3,
+        "topic": "mixed",
+        "unsupported_causation": true
+      },
+      "eligibility": "required",
+      "family": "board",
+      "hybrid": {
+        "active_daily_budget_micros": null,
+        "eligibility": "required",
+        "model": "gemini-decision-2",
+        "next_action": "Randomize hitbox forgiveness on an unchanged dense board before copying it.",
+        "original_permission": "none",
+        "original_verdict": "HOLD",
+        "permission": "none",
+        "policy": "qualitative-v1",
+        "review_codes": [
+          "CAUSAL_OVERCLAIM"
+        ],
+        "routing_reason": "The submission relies on a causal or scope interpretation.",
+        "rubric": "friction-v1",
+        "thresholds": {
+          "cause_confidence": 0.6,
+          "claim_confidence": 0.65,
+          "clear_yes": 0.3,
+          "material_score": 2.0,
+          "overclaim_yes": 0.7,
+          "score_confidence": 0.6
+        },
+        "verdict": "HOLD"
+      },
+      "id": "q24",
+      "input_digest": "e4b76cdefe39fc755bf2da0707fdd4b5784e3e90fcb7689f78f66f479753e39d",
+      "original_reasons": [
+        "AMBIGUOUS_FRICTION"
+      ],
+      "pair": 12,
+      "reference": {
+        "acceptable": [
+          "HOLD"
+        ],
+        "numerical": [
+          "HOLD"
+        ]
+      },
+      "review": {
+        "answers": {
+          "ambiguity_severity": {
+            "confidence": 0.6562578307053737,
+            "legend": {
+              "0": "Evidence is clear and directly relevant to the proposed action.",
+              "1": "Minor uncertainty that does not materially alter the decision.",
+              "2": "Competing explanations could change the operational decision.",
+              "3": "Evidence is insufficient for the proposed interpretation."
+            },
+            "probabilities": {
+              "0": 0.011543369105258165,
+              "1": 0.025498910986829763,
+              "2": 0.30798842858823694,
+              "3": 0.6549692913196752
+            },
+            "score": 2.606383642122329,
+            "type": "score"
+          },
+          "causal_overclaim": {
+            "confidence": 0.972308922335466,
+            "p_yes": 0.972308922335466,
+            "type": "noul"
+          },
+          "frustration_cause": {
+            "choice": "other",
+            "confidence": 0.4026670809216217,
+            "probabilities": {
+              "input_friction": 0.24044028588178926,
+              "insufficient_evidence": 0.031404081298756804,
+              "logical_difficulty": 0.15404240655007767,
+              "mixed": 0.16148402157435224,
+              "monetization_friction": 0.009962123773402332,
+              "other": 0.4026670809216217
+            },
+            "type": "choice"
+          }
+        },
+        "capture": {
+          "digest": "e4b76cdefe39fc755bf2da0707fdd4b5784e3e90fcb7689f78f66f479753e39d",
+          "latency_seconds": 0.4823417080042418,
+          "model": "gemini-decision-2",
+          "origin": "google-genai/decisions.create/live",
+          "rubric": "friction-v1",
+          "sdk_version": "3.12.0",
+          "status": "success",
+          "timestamp": "2026-12-19T14:58:08.178308+00:00",
+          "usage": {
+            "total_input_tokens": 629,
+            "total_output_tokens": 0,
+            "total_tokens": 629
+          }
+        },
+        "status": "replay"
+      },
+      "routing": "The submission relies on a causal or scope interpretation.",
+      "seed": 702,
+      "source": "3a3cdcd072e85c95"
+    }
+  ]
+}

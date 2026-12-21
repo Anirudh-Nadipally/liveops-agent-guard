@@ -1,0 +1,110 @@
+[
+  {
+    "arms": {
+      "C": {
+        "d0_micros": 0,
+        "early_receipts_micros": 35086746,
+        "exposed": 5489,
+        "impressions": 9129,
+        "micros": 81871790,
+        "n": 29497,
+        "pre_d7_levels": 283997,
+        "returned": 2243
+      },
+      "T": {
+        "d0_micros": 134522355,
+        "early_receipts_micros": 303144622,
+        "exposed": 15393,
+        "impressions": 38748,
+        "micros": 353757394,
+        "n": 29289,
+        "pre_d7_levels": 280975,
+        "returned": 2207
+      }
+    },
+    "d0_delta": 4592.930963843081,
+    "early_as_of": "2026-01-04T00:00:00+00:00",
+    "early_exit": 0,
+    "early_receipts_delta": 9160.616356134587,
+    "exposed_delta": 8066.094358013759,
+    "itt_delta": 9302.568480088423,
+    "later_delta": 4709.637516245341,
+    "readout": "2026-01-12T00:00:00+00:00",
+    "retention_delta": -0.0006891099279153629,
+    "revenue_unit": "usd_micros_per_player",
+    "seed": 42,
+    "synthetic": true
+  },
+  {
+    "arms": {
+      "C": {
+        "d0_micros": 0,
+        "early_receipts_micros": 35086746,
+        "exposed": 5489,
+        "impressions": 9129,
+        "micros": 81871790,
+        "n": 29497,
+        "pre_d7_levels": 283997,
+        "returned": 2243
+      },
+      "T": {
+        "d0_micros": 132994610,
+        "early_receipts_micros": 277917707,
+        "exposed": 15393,
+        "impressions": 34943,
+        "micros": 317987764,
+        "n": 29289,
+        "pre_d7_levels": 253825,
+        "returned": 2039
+      }
+    },
+    "d0_delta": 4540.769913619448,
+    "early_as_of": "2026-01-04T00:00:00+00:00",
+    "early_exit": 0.1,
+    "early_receipts_delta": 8299.306137281092,
+    "exposed_delta": 5742.334856941843,
+    "itt_delta": 8081.303500061793,
+    "later_delta": 3540.533586442345,
+    "readout": "2026-01-12T00:00:00+00:00",
+    "retention_delta": -0.006425051749076899,
+    "revenue_unit": "usd_micros_per_player",
+    "seed": 42,
+    "synthetic": true
+  },
+  {
+    "arms": {
+      "C": {
+        "d0_micros": 0,
+        "early_receipts_micros": 35086746,
+        "exposed": 5489,
+        "impressions": 9129,
+        "micros": 81871790,
+        "n": 29497,
+        "pre_d7_levels": 283997,
+        "returned": 2243
+      },
+      "T": {
+        "d0_micros": 127243290,
+        "early_receipts_micros": 199783734,
+        "exposed": 15393,
+        "impressions": 23443,
+        "micros": 213841810,
+        "n": 29289,
+        "pre_d7_levels": 172467,
+        "returned": 1563
+      }
+    },
+    "d0_delta": 4344.405408173717,
+    "early_as_of": "2026-01-04T00:00:00+00:00",
+    "early_exit": 0.5,
+    "early_receipts_delta": 5631.616117137011,
+    "exposed_delta": -1023.4647922493459,
+    "itt_delta": 4525.499136648907,
+    "later_delta": 181.0937284751899,
+    "readout": "2026-01-12T00:00:00+00:00",
+    "retention_delta": -0.022676886909034556,
+    "revenue_unit": "usd_micros_per_player",
+    "seed": 42,
+    "synthetic": true
+  }
+]
